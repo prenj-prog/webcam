@@ -1,4 +1,4 @@
-#NAME Prenj SF Ver.950/20.12.26 = 3158 cam @=is moving @@=multiple link
+#NAME Prenj SF Ver.951/23.12.26 = 3.276 cam @=is moving @@=multiple link
 #SERVICE 1:64:1:0:0:0:0:0:0:0::=== Croatia ===
 #DESCRIPTION === Croatia ===
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-003.whatsupcams.com/hls/hr_bale01.m3u8
@@ -8,7 +8,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_baskavoda4.m3u8
 #DESCRIPTION Baška Voda HD 44 @ wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-001.whatsupcams.com/hls/hr_baskavoda3.m3u8
-#DESCRIPTION Baška Voda marina 13 @ wx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Baška Voda marina 13 @ wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/hr_baskavoda2.m3u8
 #DESCRIPTION Baška Voda panorama 22 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/hr_baskavoda1.m3u8
@@ -152,17 +152,17 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/hr_korc3.m3u8
 #DESCRIPTION Korčula Tri Žala 53 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-001.whatsupcams.com/hls/hr_korcula.m3u8
-#DESCRIPTION Korčula Veliki Revelin 10 wx
+#DESCRIPTION Korčula Veliki Revelin 10 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-001.whatsupcams.com/hls/hr_krapina01.m3u8
-#DESCRIPTION Krapina 101 wx
+#DESCRIPTION Krapina 101 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_krizevci01.m3u8
 #DESCRIPTION Križevci 401 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webcam.marina-punat.hr/webcam/A3North/stream.m3u8
 #DESCRIPTION Krk Punat marina A3North cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-003.whatsupcams.com/hls/hr_krk02.m3u8
-#DESCRIPTION Krk riva 302 wx
+#DESCRIPTION Krk riva 302 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_krk03.m3u8
-#DESCRIPTION Krk Vela Placa 603 wx \c00ffff00 ## 04.12.26 OFF
+#DESCRIPTION Krk Vela Placa 603 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_labin01.m3u8
 #DESCRIPTION Labin Stari grad 601 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cams-1.netair.net/makarska-hotel-osejava-1/tracks-v1/index.fmp4.m3u8
@@ -246,7 +246,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/hr_mdraga04.m3u8
 #DESCRIPTION Opatija Mošćenička Draga centar 704 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/MDraga_Mul/MDraga_Mul.stream/chunklist.m3u8
-#DESCRIPTION Opatija Mošćenička Draga luka @ cx
+#DESCRIPTION Opatija Mošćenička Draga luka @ cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/hr_brsec01.m3u8
 #DESCRIPTION Opatija Mošćenička Draga plaža Brseč 201 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-003.whatsupcams.com/hls/hr_mdraga02.m3u8
@@ -258,7 +258,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/Advent_Opatija2/Advent_Opatija2.stream/chunklist.m3u8
 #DESCRIPTION Opatija Park Angiolina muzički paviljon cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/Ucka_Poklon/Ucka_Poklon.stream/chunklist.m3u8
-#DESCRIPTION Opatija Poklon Učka @ cx
+#DESCRIPTION Opatija Poklon Učka @ cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/Slatina_Palace/Slatina_Palace.stream/chunklist.m3u8
 #DESCRIPTION Opatija Slatina hotel Palace Bellevue cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/Slatina_Promet/Slatina_Promet.stream/chunklist.m3u8
@@ -274,7 +274,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//wowza.3tcable.hr/VoloskoSvjetionik/VoloskoSvjetionik.stream/chunklist.m3u8
 #DESCRIPTION Opatija Volosko Črnikovica @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/VoloskoMul/VoloskoMul.stream/chunklist.m3u8
-#DESCRIPTION Opatija Volosko luka @ cx \c00ffff00 ## 23.11.26 OFF
+#DESCRIPTION Opatija Volosko luka @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/Volosko_Surfing/Volosko_Surfing.stream/chunklist.m3u8
 #DESCRIPTION Opatija Volosko Preluk @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/Preluk/Preluk.stream/playlist.m3u8
@@ -298,7 +298,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/hr_mandre1.m3u8
 #DESCRIPTION Pag Mandre Kolan 71 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-003.whatsupcams.com/hls/hr_mandre2.m3u8
-#DESCRIPTION Pag Mandre Villa Violeta 32 wx
+#DESCRIPTION Pag Mandre Villa Violeta 32 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_metajna01.m3u8
 #DESCRIPTION Pag Metajna Riva 401 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-003.whatsupcams.com/hls/hr_nov8.m3u8
@@ -312,7 +312,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_nov5.m3u8
 #DESCRIPTION Pag Novalja Trg Loža 45 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_povljana02.m3u8
-#DESCRIPTION Pag Povljana Trg 402 wx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Pag Povljana Trg 402 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/hr_povljana01.m3u8
 #DESCRIPTION Pag Povljana riva i lučica 201 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/hr_pag04.m3u8
@@ -348,7 +348,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-008.whatsupcams.com/hls/hr_buildpirovac02.m3u8
 #DESCRIPTION Pirovac izgradnja vatrogasnog doma 802 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/PlatakPark/PlatakPark.stream/chunklist.m3u8
-#DESCRIPTION Platak Parking cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Platak Parking cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/PlatakRadesevo/PlatakRadesevo.stream/chunklist.m3u8
 #DESCRIPTION Platak Radeševo dno cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//wowza.3tcable.hr/PlatakRadesevoVrh/PlatakRadesevoVrh.stream/chunklist.m3u8
@@ -379,12 +379,10 @@
 #DESCRIPTION Rab Banjol panorama 503 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_everab01.m3u8
 #DESCRIPTION Rab Trg Municipium Arba ulaz u luku 601 wx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_everab02.m3u8
-#DESCRIPTION Rab Trg Sv. Kristofora 402 wx \c00ffff00 ## 20.10.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_rakovica01.m3u8
 #DESCRIPTION Rakovica 601 @ wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-001.whatsupcams.com/hls/hr_ribotel01.m3u8
-#DESCRIPTION Rijeka Botel 101 wx
+#DESCRIPTION Rijeka Botel 101 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_rijeka03.m3u8
 #DESCRIPTION Rijeka Gradski toranj Korzo 403 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_grobnik01.m3u8
@@ -476,7 +474,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_slano01.m3u8
 #DESCRIPTION Slano 401 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_slano02.m3u8
-#DESCRIPTION Slano riva Trg hrvatskih velikana 402 wx
+#DESCRIPTION Slano riva Trg hrvatskih velikana 402 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/hr_rastoke2.m3u8
 #DESCRIPTION Slunj Rastoke Slunjčica 42 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_buildsplit05.m3u8
@@ -486,7 +484,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-008.whatsupcams.com/hls/hr_split.m3u8
 #DESCRIPTION Split Matejuška 80 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-008.whatsupcams.com/hls/hr_splitbacvice01.m3u8
-#DESCRIPTION Split Plaža Bačvice 801 wx
+#DESCRIPTION Split Plaža Bačvice 801 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-008.whatsupcams.com/hls/hr_podstrana01.m3u8
 #DESCRIPTION Split Podstrana 801 @ wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/hr_split07.m3u8
@@ -641,6 +639,10 @@
 #DESCRIPTION Bjelašnica @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/bjelasnica2.m3u8
 #DESCRIPTION Bjelašnica 2 ski staza @ bx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//potok-skiba-telemach.denelop.com/streaming/Bjelasnica%2520Hotel%2520Han/stream.m3u8
+#DESCRIPTION Bjelašnica Babin dol 1.270m @ cx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//stream.semicros.com/avpano-pregled/index.m3u8%3FcookieCheck%3D1%0A
+#DESCRIPTION Bjelašnica panorama cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/blagaj_cam.m3u8
 #DESCRIPTION Blagaj @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/brcko_cam.m3u8
@@ -661,6 +663,10 @@
 #DESCRIPTION Jablaničko jezero @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/jahorina.m3u8
 #DESCRIPTION Jahorina @ bx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//potok-skiba-telemach.denelop.com/streaming/Jahorina%20Hotel%20Sport/playlist.m3u8
+#DESCRIPTION Jahorina hotel Sport 1.540m cx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//stream.semicros.com/jahorina-peggy-pregled/index.m3u8
+#DESCRIPTION Jahorina Peggy Šator cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/jajce_cam.m3u8
 #DESCRIPTION Jajce @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/kakanj_cam.m3u8
@@ -672,7 +678,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/konjic_cam2.m3u8
 #DESCRIPTION Konjic 2 @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/ba_ljubuski01.m3u8
-#DESCRIPTION Ljubuški Paragliding 601 wx
+#DESCRIPTION Ljubuški Paragliding 601 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/maglaj_cam.m3u8
 #DESCRIPTION Maglaj @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/mostar_cam.m3u8
@@ -689,8 +695,12 @@
 #DESCRIPTION Olovo @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/panonska_cam.m3u8
 #DESCRIPTION Panonska Jezera @ bx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//potok-skiba-telemach.denelop.com/streaming/Ponijeri/playlist.m3u8
+#DESCRIPTION Ponijeri KSC 1.070m @ cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/potocari_cam.m3u8
 #DESCRIPTION Potočari @ bx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//potok-skiba-telemach.denelop.com/streaming/Ravna%20Planina/stream.m3u8
+#DESCRIPTION Ravna planina cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/ravna_planina_cam.m3u8
 #DESCRIPTION Ravna planina kod Pala 900m @ bx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//webtvstream.bhtelecom.ba/sarajevo_cam.m3u8
@@ -738,9 +748,9 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/csp-55q-v2g-cls/index.m3u8
 #DESCRIPTION Batlle cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/2ou-jkw-pro-np1/index.m3u8
-#DESCRIPTION Brezovica 1 cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Brezovica 1 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/4ts-tn1-9do-044/index.m3u8
-#DESCRIPTION Brezovica 2 cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Brezovica 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/0lw-i4w-afw-9pp/index.m3u8
 #DESCRIPTION Cagllavica Roundabout cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/e1f-oy3-gat-494/index.m3u8
@@ -752,11 +762,11 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/0a9-nwg-woa-8xy/rewind-14400.m3u8
 #DESCRIPTION Kosovo Ferizaj cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/6g8-4xi-1f0-x1h/index.m3u8
-#DESCRIPTION Ferizaj City center cx
+#DESCRIPTION Ferizaj City center cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/txu-9qc-kab-9fm/index.m3u8
 #DESCRIPTION Gjakova Center cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/zrt-0fr-wyv-9o0/index.m3u8
-#DESCRIPTION Gjilan cx
+#DESCRIPTION Gjilan cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/zrt-0fr-wyv-9o0/rewind-14400.m3u8
 #DESCRIPTION Kosovo Gjilani Panorama cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/5zv-jaz-xqj-y20/index.m3u8
@@ -768,19 +778,19 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/266-akn-5qn-yn0/rewind-14400.m3u8
 #DESCRIPTION Kosovo Pristina Bus Station cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/dsh-ipv-i07-bhk/index.m3u8
-#DESCRIPTION Pristina Peyton 1 cx \c00ffff00 ## 16.12.26 OFF
+#DESCRIPTION Pristina Peyton 1 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/8r3-vis-lpe-q6i/index.m3u8
-#DESCRIPTION Pristina Peyton 2 cx \c00ffff00 ## 16.12.26 OFF
+#DESCRIPTION Pristina Peyton 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//agmipoat.live.captain.vpplayer.net/hub/6599A99F-F638-451D-AD8C-897742C01903/index.m3u8
-#DESCRIPTION Pristina Road C cx
+#DESCRIPTION Pristina Road C cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/6e1-odv-tb6-izw/index.m3u8
 #DESCRIPTION Pristina The Circle of Arabs cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/klg-iqz-39a-4dd/index.m3u8
-#DESCRIPTION Pristina Tokbashqe cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Pristina Tokbashqe cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/mc7-cgv-ra3-a61/index.m3u8
-#DESCRIPTION Pristina Ulpiana cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Pristina Ulpiana cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/b67-snx-umr-u3e/index.m3u8
-#DESCRIPTION Pristina Veternik 1 cx \c00ffff00 ## 17.12.26 OFF
+#DESCRIPTION Pristina Veternik 1 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/5zv-jaz-xqj-y20/tracks-a1/mono.ts.m3u8
 #DESCRIPTION Pristina Veternik 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/ot9-y9c-qoh-yoi/index.m3u8
@@ -790,11 +800,11 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/2js-h9r-l1y-rwo/index.m3u8
 #DESCRIPTION Prizren Tirana St. cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/l1z-w6n-4r1-i4i/index.m3u8
-#DESCRIPTION Prizren Vermice cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Prizren Vermice cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/vh3-dlb-t86-rrl/rewind-14400.m3u8
 #DESCRIPTION Kosovo Vushtrri cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/yfv-44d-9m7-6sy/index.m3u8
-#DESCRIPTION Prizren Wesley Clark cx
+#DESCRIPTION Prizren Wesley Clark cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/jrl-15u-0vp-6r8/index.m3u8
 #DESCRIPTION Sun Coast 1 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gjirafa-video-live.gjirafa.net/gjvideo-slow/vq0-9f3-d9n-b77/index.m3u8
@@ -864,7 +874,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-006.whatsupcams.com/hls/si_cerkno03.m3u8
 #DESCRIPTION Cerkno Skijalište Lom 603 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/si_cerkno06.m3u8
-#DESCRIPTION Cerkno ulaz u grad 706 wx
+#DESCRIPTION Cerkno ulaz u grad 706 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/si_crna02.m3u8
 #DESCRIPTION Črne na Koroškem 202 @ wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/si_sempeter01.m3u8
@@ -894,7 +904,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/si_kranjskagora10.m3u8
 #DESCRIPTION Kranjska Gora Vitranc 1 gornja postaja 710 @ wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/si_vrsic02.m3u8
-#DESCRIPTION Kranjska Gora Vršič Erjavčeva kuća 202 wx
+#DESCRIPTION Kranjska Gora Vršič Erjavčeva kuća 202 wx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/si_vrsic01.m3u8
 #DESCRIPTION Kranjska Gora Vršič Erjavčeva kuća 501 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-004.whatsupcams.com/hls/si_krvavec2.m3u8
@@ -1352,7 +1362,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/9945/videos/9945_panoHD.m3u8
 #DESCRIPTION Wolfgangsee MS Salzkammergut cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream1.panomax.com/camera-9945/live.m3u8
-#DESCRIPTION Wolfgangsee MS Salzkammergut live 4K cx
+#DESCRIPTION Wolfgangsee MS Salzkammergut live 4K cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//s1.live-panorama.com/keblivestreaming/streams/schmittenTVLow.sdp.stream.m3u8
 #DESCRIPTION Zell am See Schmitten cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/532/videos/532_fullHD.m3u8
@@ -1382,7 +1392,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//livecam.brucity.be/LiveBrusselsWebcams/streams/fDdnnEmqOn6Kyy3E1701416388577.m3u8
 #DESCRIPTION Brussel Brouckèreplein cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//livecam.brucity.be/LiveBrusselsWebcams/streams/vTm9wYDlwkAEO8mH1746783018793.m3u8?18fe3a7ae94b8f0554defaa3d2dc10ddc5e494f924624fbe6acb6fac278670d4
-#DESCRIPTION Brussel Grote markt cx
+#DESCRIPTION Brussel Grote markt cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 1:64:11:0:0:0:0:0:0:0::=== Brazil GMT-3 ===
 #DESCRIPTION === Brazil GMT-3 ===
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream1.panomax.com/camera-7311/live.m3u8
@@ -1398,7 +1408,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.bailesti.ro/memfs/6a60c5d6-2aec-422a-9be3-b1ff7b50571e.m3u8
 #DESCRIPTION Bailesti Civic square cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.bailesti.ro/memfs/2c2fe230-f6a7-4dbc-8ff2-33019359410b.m3u8
-#DESCRIPTION Bailesti Magic on Water cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Bailesti Magic on Water cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.bailesti.ro/memfs/79733b11-d2cf-4616-a91a-14d9b96ea050.m3u8
 #DESCRIPTION Bailesti municipality cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.bailesti.ro/memfs/80e5ea0f-8fe5-432c-a788-f21609e3cb76.m3u8
@@ -1476,7 +1486,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream.silesnet.net/webcams/jablunkov.m3u8
 #DESCRIPTION Jablunkov cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.idnes.cz/slow/jaromer_720p/playlist.m3u8
-#DESCRIPTION Jaroměř cx
+#DESCRIPTION Jaroměř cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//www.holidayinfo.cz/hol3_data.php?type=camvideo&ext=mp4&camid=2120&cdt=29991231235959&dt=29991231235959
 #DESCRIPTION Koprivna cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//www.holidayinfo.cz/hol3_data.php?type=camvideo&ext=mp4&camid=2142&cdt=29991231235959&dt=29991231235959
@@ -1500,7 +1510,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//www.holidayinfo.cz/hol3_data.php?type=camvideo&ext=mp4&camid=2124&cdt=29991231235959&dt=29991231235959
 #DESCRIPTION Praded cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//live.idnes.cz/slow/amc/playlist.m3u8
-#DESCRIPTION Praha 1 cx
+#DESCRIPTION Praha 1 cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//live.idnes.cz/slow/planespotting_720p/playlist.m3u8
 #DESCRIPTION Praha Airport cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//www.holidayinfo.cz/hol3_data.php?type=camvideo&ext=mp4&camid=2127&cdt=29991231235959&dt=29991231235959
@@ -1508,7 +1518,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=tobogan
 #DESCRIPTION Praha Petynka Pool water slide cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//live.idnes.cz/slow/amc_720p/playlist.m3u8
-#DESCRIPTION Praha Smichov cx
+#DESCRIPTION Praha Smichov cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//live.idnes.cz/slow/vrsovice_720p/playlist.m3u8
 #DESCRIPTION Praha Vrsovice cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//live.idnes.cz/slow/vytopna_360p/playlist.m3u8
@@ -1854,7 +1864,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn.livespotting.com/vpu/46whfv4n/z44s8a8m.m3u8
 #DESCRIPTION Hamburg Bei den St. Pauli Landungsbrücken lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//livespotting.tv/deutschland/hamburg/l2mucuq9
-#DESCRIPTION Hamburg Englische Planke @ lx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Hamburg Englische Planke @ lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn.livespotting.com/vpu/ae9twnah/0rv6h4hx.m3u8
 #DESCRIPTION Hamburg Fischertwiete @ lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn.livespotting.com/vpu/snvfy5ws/8o4b2fw4.m3u8
@@ -2046,7 +2056,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mediacp.alphastream.eu/alexandro/index.m3u8
 #DESCRIPTION Alexandroupolis cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//livespotting.tv/griechenland/alonia/1xueldy2
-#DESCRIPTION Alonia Central Macedonia lx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Alonia Central Macedonia lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/stream.kefaloniapress.gr/cam2/video1_stream.m3u8
 #DESCRIPTION Argostoli Seaside Road Kefalonia cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream.kefaloniapress.gr/cam2/video1_stream.m3u8
@@ -2148,7 +2158,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mediawp.alphastream.eu/perithorio/perithorio/playlist.m3u8
 #DESCRIPTION Perithori Drama cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mediacp.alphastream.eu/pertouli/index.m3u8
-#DESCRIPTION Pertouli Ski Center Live cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Pertouli Ski Center Live cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//mediacp.alphastream.eu/panteleimonas1/tracks-v1/index.fmp4.m3u8
 #DESCRIPTION Platamon Castle Neos Panteleimonas
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/stream.kefaloniapress.gr/cam6/video1_stream.m3u8
@@ -2192,7 +2202,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mediacp.alphastream.eu/trikalacity3/index.m3u8
 #DESCRIPTION Trikala Fortress cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//livecameras.gr%3a30443/live/trip1/chunks.m3u8
-#DESCRIPTION Tripoli Arkadios Peloponnese cx
+#DESCRIPTION Tripoli Arkadios Peloponnese cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mediacp.alphastream.eu/kataraktis/index.m3u8
 #DESCRIPTION Tzoumerka 1.660m cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mediawp.alphastream.eu/valtino/valtino/playlist.m3u8
@@ -2227,23 +2237,23 @@
 #DESCRIPTION 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.earthcam.com/world/hungary/budapest/?cam=hotelvictoria
 #DESCRIPTION Budapest Hotel Victoria cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/q=worst/www.earthcam.com/world/hungary/budapest/?cam=hotelvictoria:Hungary Budapest Parliament*
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/q=worst/www.earthcam.com/world/hungary/budapest/?cam=hotelvictoria
 #DESCRIPTION Budapest Parliament cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5a1d2f80f15fb:Hungary Debrecen Kossuth tér*
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5a1d2f80f15fb
 #DESCRIPTION Debrecen Kossuth tér cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5b3b5d9a29e15:Hungary Debrecen Ködszínház*
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5b3b5d9a29e15
 #DESCRIPTION Debrecen Ködszínház cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5a1d2f277c3cb:Hungary Debrecen Békás-tó*
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5a1d2f277c3cb
 #DESCRIPTION Debrecen Békás-tó cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//mms.iptv.unideb.hu/ipcam/ipcam.sport.stream/playlist.m3u8
 #DESCRIPTION Debrecen University Square cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g1.ipcamlive.com/player/player.php?alias=5ce2a3150f8d5:Hungary Fertöszentmiklos Meidl-Airport*
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g1.ipcamlive.com/player/player.php?alias=5ce2a3150f8d5
 #DESCRIPTION Fertöszentmiklos Meidl-Airport cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//597898896a88d.streamlock.net/live/komarom-foter.stream/playlist.m3u8
 #DESCRIPTION Komárom Freedom Square cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//597898896a88d.streamlock.net/live/komarom-templom.stream/playlist.m3u8
 #DESCRIPTION Komárom Jókai Square cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=nkplatan4:Hungary Nagykanizsa*
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=nkplatan4
 #DESCRIPTION Nagykanizsa cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//gerzson.volgyvaros.hu/hls/live.stream.m3u8
 #DESCRIPTION Salgótarján cx
@@ -2264,7 +2274,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=6501dd6068492&autoplay=1&mute=1&disablezoombutton=1&disabledownloadbutton=1&disablenavigation=1
 #DESCRIPTION Hella Landhotel cam 1 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//bang.snerpa.is/live/live/hrafnseyri.stream/chunklist_w445115296.m3u8
-#DESCRIPTION Hrafnseyri cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Hrafnseyri cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//bang.snerpa.is/live/live/sudavik1.stream/playlist.m3u8
 #DESCRIPTION Súðavík cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//bang.snerpa.is/live/live/klofningur2.stream/chunklist_w74500366.m3u8
@@ -2311,20 +2321,96 @@
 #DESCRIPTION === Italy ===
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/7774/videos/7774_fullHD.m3u8
 #DESCRIPTION Ahrntal cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/it_alghero06.m3u8
-#DESCRIPTION Alghero Sardinija plaža Lazzaretto 706 wx \c00ffff00 ## 19.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_alghero03.m3u8
+#DESCRIPTION Alghero La Stalla Beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_alghero06.m3u8
+#DESCRIPTION Alghero Lazzaretto Beach wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-004.whatsupcams.com/hls/it_alghero02.m3u8
+#DESCRIPTION Alghero Maia Pia Beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_alghero01.m3u8
+#DESCRIPTION Alghero Mugoni Beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_alghero05.m3u8
+#DESCRIPTION Alghero Poglina Beach wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5e0add8153fcd.streamlock.net%3a1936/vedetta2/alghero-punta-negra.stream/chunklist_w64667534.m3u8
+#DESCRIPTION Alghero Punta Negra cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1454/videos/1454_fullHD.m3u8
 #DESCRIPTION Alta Badia Club Moritzino cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/numana.stream/chunklist_w146642056.m3u8
+#DESCRIPTION Ancona Numana cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/portonovo-baia.stream/chunklist_w1570828393.m3u8
+#DESCRIPTION Ancona Portonovo Baia cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/portonovo-spiaggia.stream/chunklist_w1855749379.m3u8
+#DESCRIPTION Ancona Portonovo Spiaggia cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/senigallia-marzocca.stream/chunklist_w798879868.m3u8
+#DESCRIPTION Ancona Senigalia Marzocca cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/senigallia-panoramica.stream/chunklist_w1798865824.m3u8
+#DESCRIPTION Ancona Senigalia Panoramica cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/senigallia-lungomare-dante-alighieri.stream/chunklist_w1580295949.m3u8
+#DESCRIPTION Ancona Senigalia lungomare cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/senigallia-parco-giochi.stream/chunklist_w683606180.m3u8
+#DESCRIPTION Ancona Senigallia Parco giocchi cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/pieve-santo-stefano.stream/chunklist_w1867760102.m3u8
+#DESCRIPTION Arezzo Pieve Santo Stefano cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/porto-san-benedetto-del-tronto.stream/chunklist_w296748088.m3u8
+#DESCRIPTION Ascoli Piceno Porto San Bebedetto Del Tronto cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/riserva-naturale-sentina.stream/chunklist_w2108158230.m3u8
+#DESCRIPTION Ascoli Piceno Riserva Naturale Sentina cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/auronzo-cadore-monteagudo.stream/chunklist_w1578887097.m3u8
+#DESCRIPTION Belluno Aurozo Cadore Monte Agudo 1 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/auronzo-cadore-monteagudo-malon.stream/chunklist_w28932755.m3u8
+#DESCRIPTION Belluno Aurozo Cadore Monte Agudo cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/7661/videos/7661_fullHD.m3u8
 #DESCRIPTION Bergeggi Isola cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lago-iseo.stream/chunklist_w1382717468.m3u8
+#DESCRIPTION Brescia Lago D Iseo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lago-iseo-pilzone.stream/chunklist_w1863812465.m3u8
+#DESCRIPTION Brescia Lago Iseo Pilzone cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/tignale-pra-de-la-fam.stream/chunklist_w844956000.m3u8
+#DESCRIPTION Brescia Tignale Pra De La Fam cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_muravera01.m3u8
+#DESCRIPTION Cagliari Costa Rei Muravera wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_cagliari02.m3u8
+#DESCRIPTION Cagliari Poetto Beach wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-002.whatsupcams.com/hls/it_cagliari01.m3u8
 #DESCRIPTION Cagliari Poetto wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.twitch.tv/spisandro
+#DESCRIPTION Calabria Coreca Amantea @@ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/spisandro
 #DESCRIPTION Calabria Coreca Amantea cx \c00ffff00 ## 08.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/bonefro.stream/chunklist_w1952625794.m3u8
+#DESCRIPTION Campobasso Bonefro cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/jelsi.stream/chunklist_w8703448.m3u8
+#DESCRIPTION Campobasso Jelsi cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/piazza-municipio.stream/chunklist_w1194860996.m3u8
+#DESCRIPTION Campobasso Piazza del Municipio cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/ripabottoni.stream/chunklist_w900050168.m3u8
+#DESCRIPTION Campobasso Ripabottoni cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/termoli-porto.stream/chunklist_w1176852527.m3u8
+#DESCRIPTION Campobasso Termoli Porto cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1343/videos/1343_fullHD.m3u8
 #DESCRIPTION Canazei Col dei Rossi cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/etna-crateri-sommitali.stream/chunklist_w327681548.m3u8
+#DESCRIPTION Catania Vulcano Etna Crateri Sommitali cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/etna-sant-alfio.stream/chunklist_w653431677.m3u8
+#DESCRIPTION Catania Vulcano Etna Sant Alfio cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vulcano-etna-sud-est/vulcano-etna-sud-est.stream/chunklist_w1177717493.m3u8
+#DESCRIPTION Catania Vulcano Etna Sud-Est cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/catania-etna.stream/chunklist_w1248781865.m3u8
+#DESCRIPTION Catania Vulcano Etna in diretta cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/belcastro.stream/chunklist_w769778928.m3u8
+#DESCRIPTION Catanzaro Belcastro cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/brognaturo.stream/chunklist_w289141219.m3u8
+#DESCRIPTION Catanzaro Brognaturo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/gizzeria.stream/chunklist_w1292675993.m3u8
+#DESCRIPTION Catanzaro Gizzeria cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/serra-san-bruno.stream/chunklist_w250705056.m3u8
+#DESCRIPTION Catanzaro Serra San Bruno cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/soverato.stream/chunklist_w1408028049.m3u8
+#DESCRIPTION Catanzaro Soverato cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/931/videos/931_fullHD.m3u8
 #DESCRIPTION Cervinia Plateau Rosa 3.480m cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/cremia.stream/chunklist_w922841468.m3u8
+#DESCRIPTION Como Como Cremia cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/7200/videos/7200_fullHD.m3u8
 #DESCRIPTION Cortina d Ampezzo Col Gallina cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/2880/videos/2880_fullHD.m3u8
@@ -2333,172 +2419,418 @@
 #DESCRIPTION Cortina d Ampezzo Pomedes cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/6192/videos/6192_fullHD.m3u8
 #DESCRIPTION Cortina d Ampezzo Rifugio Faloria 2.120m cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/webcamgardenacciamonte
-#DESCRIPTION Dolomiti Alta Badia Gardenaccia cx \c00ffff00 ## 08.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/webcamgarniladinia
-#DESCRIPTION Dolomiti Val Fiorentina Garní Ladinia Hotel cx \c00ffff00 ## 08.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.twitch.tv/webcamgardenacciamonte
+#DESCRIPTION Dolomiti Alta Badia Gardenaccia @@ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.twitch.tv/webcamgarniladinia
+#DESCRIPTION Dolomiti Val Fiorentina Garní Ladinia Hotel @@ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/fermo-piazza-del-popolo.stream/chunklist_w2058274240.m3u8
+#DESCRIPTION Fermo  Piazza Del Popolo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/fermo-comune.stream/chunklist_w1469984972.m3u8
+#DESCRIPTION Fermo Comune cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marina-palmense.stream/chunklist_w1134564646.m3u8
+#DESCRIPTION Fermo Marina Palmense cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/nautica-picena.stream/chunklist_w888580724.m3u8
+#DESCRIPTION Fermo Nautica Picena cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/porto-san-giorgio.stream/chunklist_w1974716149.m3u8
+#DESCRIPTION Fermo Porto San Giorgio cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/comacchio-lido-di-volano.stream/chunklist_w54049775.m3u8
+#DESCRIPTION Ferrara Comacchio Lido di Volano cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lesina-comune1.stream/chunklist_w942062439.m3u8
+#DESCRIPTION Foggia Lesina cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/peschici.stream/chunklist_w2090515894.m3u8
+#DESCRIPTION Foggia Peschici 1 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/peschici-gargano.stream/chunklist_w939718145.m3u8
+#DESCRIPTION Foggia Peschici Gargano cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/peschici-manaccora.stream/chunklist_w1596600761.m3u8
+#DESCRIPTION Foggia Peschici Manaccora cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/peschici-zaiana.stream/chunklist_w1131696993.m3u8
+#DESCRIPTION Foggia Peschici Zaiana cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/peschici-sud.stream/chunklist_w1180703146.m3u8
+#DESCRIPTION Foggia Peschici cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/tremiti-porto-san-domino.stream/chunklist_w724649395.m3u8
+#DESCRIPTION Foggia Tremiti San Domino cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/tremiti-san-nicola.stream/chunklist_w430341015.m3u8
+#DESCRIPTION Foggia Tremiti San Nicola cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/vieste.stream/chunklist_w2117291457.m3u8
+#DESCRIPTION Foggia Vieste cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/6636/videos/6636_fullHD.m3u8
 #DESCRIPTION Frabosa Sottana Prato Nevoso 2.000m cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/camogli.stream/chunklist_w458539213.m3u8
+#DESCRIPTION Genova Camogli cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/cavi-di-lavagna.stream/chunklist_w1582324595.m3u8
+#DESCRIPTION Genova Cavi di Lavagna cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=6166ebad0c2a0
-#DESCRIPTION Genova Panorama 1 cx
+#DESCRIPTION Genova Panorama 1 @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=6286693e4e708
-#DESCRIPTION Genova Panorama 2 cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=6166eb417160c
-#DESCRIPTION Genova Panorama 3 cx
+#DESCRIPTION Genova Panorama 2 @ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=6166eb417160c:
+#DESCRIPTION Genova Panorama 3 @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=616694726ad6a
-#DESCRIPTION Genova Panorama 4 cx
+#DESCRIPTION Genova Panorama 4 @ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/sori.stream/chunklist_w1413357967.m3u8
+#DESCRIPTION Genova Sori cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/it_giba01.m3u8
 #DESCRIPTION Giba Sardinija Porto Botte plaža 701 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/it_riopusteria01.m3u8
 #DESCRIPTION Gitschberg Jochtal skijališta 501 wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/orbetello.stream/chunklist_w779773516.m3u8
+#DESCRIPTION Grosetto Ortobello cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/andagna.stream/chunklist_w74603410.m3u8
+#DESCRIPTION Imperia Andagna cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/2932/videos/2932_fullHD.m3u8
 #DESCRIPTION Kronplatz Piz de Plaies cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/roccaraso-aremogna.stream/chunklist_w836534135.m3u8
+#DESCRIPTION L Aquila Roccaraso Aremogna cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/roccaraso-pizzalto.stream/chunklist_w98655905.m3u8
+#DESCRIPTION L Aquila Roccaraso Pizzalto cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/roccaraso-centro.stream/chunklist_w856237029.m3u8
+#DESCRIPTION L Aquila Roccaraso cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_lamaddalena03.m3u8
+#DESCRIPTION La Maddalena Cala Gavetta wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_lamaddalena01.m3u8
+#DESCRIPTION La Maddalena Ponte Caprera wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/levanto.stream/chunklist_w1822995392.m3u8
+#DESCRIPTION La Spezia Levanto cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marinella-di-sarzana.stream/chunklist_w540989877.m3u8
+#DESCRIPTION La Spezia Marinella di Sarzana cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/916/videos/916_fullHD.m3u8
 #DESCRIPTION La Thuile Chaz Dura 2.579m cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_manerbagarda01.m3u8
 #DESCRIPTION Lago di Garda Manerba del Garda wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/foce-sisto.stream/chunklist_w994311673.m3u8
+#DESCRIPTION Latina Foce Sisto cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/piazza-di-sabaudia-giardini.stream/chunklist_w278491660.m3u8
+#DESCRIPTION Latina Piazza di Sabaudia Giardini cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/ponza.stream/chunklist_w345150199.m3u8
+#DESCRIPTION Latina Ponza cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/sabaudia-lungomare-spiaggia.stream/chunklist_w650428644.m3u8
+#DESCRIPTION Latina Sabaudia lungomare cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/salto-di-fondi.stream/chunklist_w1871390406.m3u8
+#DESCRIPTION Latina Salto di Fondi cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/san-felice-circeo.stream/chunklist_w610867916.m3u8
+#DESCRIPTION Latina San Felice Circeo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/sezze.stream/chunklist_w218867515.m3u8
+#DESCRIPTION Latina Sezze cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/spiaggia-di-vindicio.stream/chunklist_w1258594223.m3u8
+#DESCRIPTION Latina Spiaggia di Vindicio cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/torre-paola.stream/chunklist_w1488688313.m3u8
+#DESCRIPTION Latina Torre Paola cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/santa-maria-al-bagno.stream/chunklist_w282821687.m3u8
+#DESCRIPTION Lecce Santa Maria al Bagno cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/colico-nord.stream/chunklist_w1188098099.m3u8
+#DESCRIPTION Lecco Colico Nord cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/colico-piano.stream/chunklist_w1239792634.m3u8
+#DESCRIPTION Lecco Colico Piano cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/dervio-sud.stream/chunklist_w189956222.m3u8
+#DESCRIPTION Lecco Dervio Sud cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/dervio-valmadrera.stream/chunklist_w1593130006.m3u8
+#DESCRIPTION Lecco Dervio Valmadrera cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/2892/videos/2892_fullHD.m3u8
 #DESCRIPTION Ledro Mezzolago cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/it_livigno04.m3u8
 #DESCRIPTION Livigno 504 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/it_livigno05.m3u8
 #DESCRIPTION Livigno Hotel Primula 505 wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/castiglioncello.stream/chunklist_w1615676232.m3u8
+#DESCRIPTION Livorno Castiglioncello cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lido-di-camaiore.stream/chunklist_w2086572134.m3u8
+#DESCRIPTION Lucca Lido di Camaiore cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/torre-del-lago-puccini.stream/chunklist_w1791304759.m3u8
+#DESCRIPTION Lucca Torre del Lago Puccini cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1023/videos/1023_fullHD.m3u8
 #DESCRIPTION Madonna di Campiglio Pradalago cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/5647/videos/5647_fullHD.m3u8
 #DESCRIPTION Madritsch Sulden cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marina-di-carrara.stream/chunklist_w2032421908.m3u8
+#DESCRIPTION Massa Carrara Marina di Carrara cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/stromboli.stream/chunklist_w756831693.m3u8
+#DESCRIPTION Messina Stromboli cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/2/master.m3u8
-#DESCRIPTION meteoproject.eu 2 cx
+#DESCRIPTION Meteoproject.eu 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/8/master.m3u8
-#DESCRIPTION meteoproject.eu 8 cx
+#DESCRIPTION Meteoproject.eu 8 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/11/master.m3u8
-#DESCRIPTION meteoproject.eu 11 cx
+#DESCRIPTION Meteoproject.eu 11 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/14/master.m3u8
-#DESCRIPTION meteoproject.eu 14 cx
+#DESCRIPTION Meteoproject.eu 14 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/15/master.m3u8
-#DESCRIPTION meteoproject.eu 15 cx
+#DESCRIPTION Meteoproject.eu 15 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/18/master.m3u8
-#DESCRIPTION meteoproject.eu 18 cx
+#DESCRIPTION Meteoproject.eu 18 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/21/master.m3u8
-#DESCRIPTION meteoproject.eu 21 cx
+#DESCRIPTION Meteoproject.eu 21 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/24/master.m3u8
-#DESCRIPTION meteoproject.eu 24 cx
+#DESCRIPTION Meteoproject.eu 24 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/28/master.m3u8
-#DESCRIPTION meteoproject.eu 28 cx
+#DESCRIPTION Meteoproject.eu 28 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/31/master.m3u8
-#DESCRIPTION meteoproject.eu 31 cx
+#DESCRIPTION Meteoproject.eu 31 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/33/master.m3u8
-#DESCRIPTION meteoproject.eu 33 cx
+#DESCRIPTION Meteoproject.eu 33 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/34/master.m3u8
-#DESCRIPTION meteoproject.eu 34 cx
+#DESCRIPTION Meteoproject.eu 34 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/35/master.m3u8
-#DESCRIPTION meteoproject.eu 35 cx
+#DESCRIPTION Meteoproject.eu 35 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/36/master.m3u8
-#DESCRIPTION meteoproject.eu 36 cx
+#DESCRIPTION Meteoproject.eu 36 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/43/master.m3u8
-#DESCRIPTION meteoproject.eu 43 cx
+#DESCRIPTION Meteoproject.eu 43 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/46/master.m3u8
-#DESCRIPTION meteoproject.eu 46 cx
+#DESCRIPTION Meteoproject.eu 46 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/47/master.m3u8
-#DESCRIPTION meteoproject.eu 47 cx
+#DESCRIPTION Meteoproject.eu 47 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/49/master.m3u8
-#DESCRIPTION meteoproject.eu 49 cx
+#DESCRIPTION Meteoproject.eu 49 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/50/master.m3u8
-#DESCRIPTION meteoproject.eu 50 cx
+#DESCRIPTION Meteoproject.eu 50 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/51/master.m3u8
-#DESCRIPTION meteoproject.eu 51 cx
+#DESCRIPTION Meteoproject.eu 51 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/52/master.m3u8
-#DESCRIPTION meteoproject.eu 52 cx
+#DESCRIPTION Meteoproject.eu 52 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/57/master.m3u8
-#DESCRIPTION meteoproject.eu 57 lx
+#DESCRIPTION Meteoproject.eu 57 lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/58/master.m3u8
-#DESCRIPTION meteoproject.eu 58 cx
+#DESCRIPTION Meteoproject.eu 58 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/59/master.m3u8
-#DESCRIPTION meteoproject.eu 59 cx
+#DESCRIPTION Meteoproject.eu 59 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/60/master.m3u8
-#DESCRIPTION meteoproject.eu 60 cx
+#DESCRIPTION Meteoproject.eu 60 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/61/master.m3u8
-#DESCRIPTION meteoproject.eu 61 cx
+#DESCRIPTION Meteoproject.eu 61 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/63/master.m3u8
-#DESCRIPTION meteoproject.eu 63 cx
+#DESCRIPTION Meteoproject.eu 63 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/64/master.m3u8
-#DESCRIPTION meteoproject.eu 64 cx
+#DESCRIPTION Meteoproject.eu 64 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/68/master.m3u8
-#DESCRIPTION meteoproject.eu 68 cx
+#DESCRIPTION Meteoproject.eu 68 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/69/master.m3u8
-#DESCRIPTION meteoproject.eu 69 cx
+#DESCRIPTION Meteoproject.eu 69 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/70/master.m3u8
-#DESCRIPTION meteoproject.eu 70 cx
+#DESCRIPTION Meteoproject.eu 70 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/71/master.m3u8
-#DESCRIPTION meteoproject.eu 71 cx
+#DESCRIPTION Meteoproject.eu 71 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/72/master.m3u8
-#DESCRIPTION meteoproject.eu 72 cx
+#DESCRIPTION Meteoproject.eu 72 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/73/master.m3u8
-#DESCRIPTION meteoproject.eu 73 cx
+#DESCRIPTION Meteoproject.eu 73 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/75/master.m3u8
-#DESCRIPTION meteoproject.eu 75 cx
+#DESCRIPTION Meteoproject.eu 75 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/76/master.m3u8
-#DESCRIPTION meteoproject.eu 76 cx
+#DESCRIPTION Meteoproject.eu 76 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/78/master.m3u8
-#DESCRIPTION meteoproject.eu 78 cx
+#DESCRIPTION Meteoproject.eu 78 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/80/master.m3u8
-#DESCRIPTION meteoproject.eu 80 cx
+#DESCRIPTION Meteoproject.eu 80 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/81/master.m3u8
-#DESCRIPTION meteoproject.eu 81 cx
+#DESCRIPTION Meteoproject.eu 81 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/83/master.m3u8
-#DESCRIPTION meteoproject.eu 83 cx
+#DESCRIPTION Meteoproject.eu 83 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/84/master.m3u8
-#DESCRIPTION meteoproject.eu 84 cx
+#DESCRIPTION Meteoproject.eu 84 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/85/master.m3u8
-#DESCRIPTION meteoproject.eu 85 cx
+#DESCRIPTION Meteoproject.eu 85 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/86/master.m3u8
-#DESCRIPTION meteoproject.eu 86 cx
+#DESCRIPTION Meteoproject.eu 86 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/87/master.m3u8
-#DESCRIPTION meteoproject.eu 87 cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Meteoproject.eu 87 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/90/master.m3u8
-#DESCRIPTION meteoproject.eu 90 cx
+#DESCRIPTION Meteoproject.eu 90 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/92/master.m3u8
-#DESCRIPTION meteoproject.eu 92 cx
+#DESCRIPTION Meteoproject.eu 92 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/96/master.m3u8
-#DESCRIPTION meteoproject.eu 96 cx
+#DESCRIPTION Meteoproject.eu 96 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/97/master.m3u8
-#DESCRIPTION meteoproject.eu 97 cx
+#DESCRIPTION Meteoproject.eu 97 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/100/master.m3u8
-#DESCRIPTION meteoproject.eu 100 cx
+#DESCRIPTION Meteoproject.eu 100 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream-meteoproject.eu/data/101/master.m3u8
-#DESCRIPTION meteoproject.eu 101 cx
+#DESCRIPTION Meteoproject.eu 101 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1437/videos/1437_fullHD.m3u8
 #DESCRIPTION Mont Blanc Punta Helbronner 3.462m cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/bacoli.stream/chunklist_w1820739981.m3u8
+#DESCRIPTION Napoli Bacoli cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/molo-beverello.stream/chunklist_w2127636256.m3u8
+#DESCRIPTION Napoli Molo Beverello cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_olbia01.m3u8
+#DESCRIPTION Olbia Beach of Pittulongu wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_budoni01.m3u8
+#DESCRIPTION Olbia Budoni La Caletta Beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_arzachena02.m3u8
+#DESCRIPTION Olbia Costa Smeralda Porto Cervo wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_arzachena05.m3u8
+#DESCRIPTION Olbia Costa Smeralda Povero Beach wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_olbia05.m3u8
+#DESCRIPTION Olbia Entrata al Porto di Olbia wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_golfoaranci02.m3u8
+#DESCRIPTION Olbia Golfo Aranci Cala Sabina wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_golfoaranci01.m3u8
+#DESCRIPTION Olbia Golfo Aranci Cala Sassari wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_olbia02.m3u8
+#DESCRIPTION Olbia Le Saline Beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/olbia-marina-costa-corallina.stream/playlist.m3u8
+#DESCRIPTION Olbia Marina Costa Corallina cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/olbia-marina-costa-corallina2.stream/chunklist_w491329675.m3u8
+#DESCRIPTION Olbia Marina Costa Corallina cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/olbia-marina-maria.stream/playlist.m3u8
+#DESCRIPTION Olbia Marina Maria cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_arzachena03.m3u8
+#DESCRIPTION Olbia Monte Moro Costa Smeralda wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/pittulongu.stream/playlist.m3u8
+#DESCRIPTION Olbia Pittulongu cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_olbia03.m3u8
+#DESCRIPTION Olbia Porto Rotondo Marinella Beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_loiri01.m3u8
+#DESCRIPTION Olbia Porto San Paolo Porto Taverna Loiri wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/capo-coda-cavallo.stream/chunklist_w1703491536.m3u8
+#DESCRIPTION Olbia San Teodoro Capo Coda Cavallo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_santeodoro01.m3u8
+#DESCRIPTION Olbia San Teodoro La Cinta wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_santeodoro02.m3u8
+#DESCRIPTION Olbia San Teodoro Lu Impostu wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_santateresa04.m3u8
+#DESCRIPTION Olbia Santa Teresa Gallura Rena Bianca wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_santateresa02.m3u8
+#DESCRIPTION Olbia Santa Teresa Gallura Rena Majore wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5e0add8153fcd.streamlock.net%3a1936/vedetta2/olbia-lega-navale.stream/chunklist_w450484659.m3u8
+#DESCRIPTION Olbia-Lega Navale cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_oristano05.m3u8
+#DESCRIPTION Oristano Putzu Idu Cala Saline wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/san-giovanni-sinis.stream/playlist.m3u8
+#DESCRIPTION Oristano San Giovanni Sinis cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/torre-grande.stream/chunklist_w173619459.m3u8
+#DESCRIPTION Oristano Torre Grande cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/it_palau05.m3u8
 #DESCRIPTION Palau Sardinija Isola dei Gabbiani 505 @ wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/mondello-le-lunette.stream/chunklist_w1432866862.m3u8
+#DESCRIPTION Palermo Le Lunette cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/8018/videos/8018_fullHD.m3u8
 #DESCRIPTION Pejo Tarlenta cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/webcampennabilli
-#DESCRIPTION Pennabilli cx \c00ffff00 ## 08.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.twitch.tv/webcampennabilli
+#DESCRIPTION Pennabilli @@ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/magione-lago-trasimeno.stream/chunklist_w1253064501.m3u8
+#DESCRIPTION Perugia Magione Lago Trasimeno cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/monte-del-lago.stream/chunklist_w193787181.m3u8
+#DESCRIPTION Perugia Monte Del Lago cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/calambrone.stream/chunklist_w1589943941.m3u8
+#DESCRIPTION Pisa Calambrone cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/pontedera-laghi-braccini.stream/chunklist_w1497363046.m3u8
+#DESCRIPTION Pisa Pontedera Laghi Braccini cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream1.panomax.com/camera-10524/live.m3u8
 #DESCRIPTION Ponte di Legno 8K cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video1.earthcam.com/myearthcam/9b767d8286c744080699ee5b139c6bcf.flv/playlist.m3u8
+#DESCRIPTION Porto di Civitavecchia cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=630e3bc12d3f9
-#DESCRIPTION Portofino Bay cx
+#DESCRIPTION Portofino Bay @ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=630e3b24e13c8
+#DESCRIPTION Portofino Panorama @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=630e3b24e13c8
 #DESCRIPTION Portofino Panorama cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/boretto.stream/chunklist_w1195364675.m3u8
+#DESCRIPTION Reggio Emilia Boretto cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marina-di-ragusa.stream/chunklist_w717485611.m3u8
+#DESCRIPTION Ragusa Marina di Ragusa 1 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/cattolica.stream/chunklist_w1171751665.m3u8
+#DESCRIPTION Rimini Cattolica cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lido-bagno39.stream/chunklist_w2043547804.m3u8
+#DESCRIPTION Rimini Lido Bagno39 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/misano-adriatico-marina.stream/chunklist_w1231944908.m3u8
+#DESCRIPTION Rimini Misano Adriatico Marina cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/riccione-porto-canale.stream/chunklist_w668472900.m3u8
+#DESCRIPTION Rimini Riccione Porto Canale cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_roburent01.m3u8
 #DESCRIPTION Roburent Monte Alpet wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/anzio-levante.stream/chunklist_w1554011231.m3u8
+#DESCRIPTION Roma Anzio Levante cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/anzio-lido-delle-sirene.stream/chunklist_w96942046.m3u8
+#DESCRIPTION Roma Anzio Lido delle Sirene cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/streamapprodo-sud.stream/chunklist_w2020057411.m3u8
+#DESCRIPTION Roma Anzio Lido di Cincinnato cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/cerveterisud.stream/chunklist_w858475684.m3u8
+#DESCRIPTION Roma Cerveteri sud cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/colosseo.stream/playlist.m3u8
+#DESCRIPTION Roma Colosseo 1 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/fiumicino-darsena.stream/chunklist_w1052349085.m3u8
+#DESCRIPTION Roma Fiumicino Darsena cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/fregene-sud.stream/chunklist_w1668727243.m3u8
+#DESCRIPTION Roma Fregene sud cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_roma04.m3u8
-#DESCRIPTION Roma IV wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/ladispoli-sanguinara.stream/chunklist_w958986400.m3u8
+#DESCRIPTION Roma Ladispoli Sanguinara cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lago-di-bracciano.stream/chunklist_w982108022.m3u8
+#DESCRIPTION Roma Lago di Bracciano cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/streamlavinio2.stream/chunklist_w492730164.m3u8
+#DESCRIPTION Roma Lavinio 2 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lavinio-belvedere.stream/chunklist_w1608047514.m3u8
+#DESCRIPTION Roma Lavinio Belvedere cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lido-di-ostia.stream/chunklist_w714677676.m3u8
+#DESCRIPTION Roma Lido di Ostia cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marina-di-san-nicola.stream/chunklist_w2067449665.m3u8
+#DESCRIPTION Roma Marina Di San Nicola cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/tor-san-lorenzo.stream/chunklist_w1502637792.m3u8
+#DESCRIPTION Roma Nauticlub Fusano cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/nettuno-marina-darsena.stream/chunklist_w317125887.m3u8
+#DESCRIPTION Roma Nettuno Marina Darsena cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/piazza-venezia.stream/playlist.m3u8
+#DESCRIPTION Roma Piazza Venezia cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/anzio-levante.stream/chunklist_w1680529974.m3u8
+#DESCRIPTION Roma Riviera Levante cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/tor-san-lorenzo.stream/chunklist_w122759593.m3u8
+#DESCRIPTION Roma Tor San Lorenzo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/torvaianica.stream/chunklist_w1850305773.m3u8
+#DESCRIPTION Roma Torvaianica cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/trevignano.stream/chunklist_w1833520534.m3u8
+#DESCRIPTION Roma Trevignano cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.panomax.com%3a3000/live/Za7rUJnq0XBVQZQnou14/index.m3u8
 #DESCRIPTION Royal Hotel Sanremo 4K cx \c00ffff00 ## 12.11.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/camerota-est.stream/chunklist_w1019552572.m3u8
+#DESCRIPTION Salerno Camerota est cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/camerota-ovest.stream/chunklist_w443158505.m3u8
+#DESCRIPTION Salerno Camerota ovest cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/pioppi-porto-del-fico.stream/chunklist_w545405491.m3u8
+#DESCRIPTION Salerno Pioppi Porto del Fico cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/sicignano.stream/chunklist_w624119682.m3u8
+#DESCRIPTION Salerno Sicignano cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-001.whatsupcams.com/hls/it_sanvincenzo01.m3u8
-#DESCRIPTION San Vincenzo wx \c00ffff00 ## 08.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/8063/videos/8063_fullHD.m3u8
 #DESCRIPTION Sand in Taufers Speikboden Alm 2248m cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1029/videos/1029_fullHD.m3u8
 #DESCRIPTION Santa Caterina Valfurva Sunnyvalley cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_aglientu01.m3u8
-#DESCRIPTION Sardegna Aglientu wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_palau01.m3u8
 #DESCRIPTION Sardegna Palau I wx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_palau03.m3u8
-#DESCRIPTION Sardegna Palau III wx \c00ffff00 ## 08.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/badesi.stream/playlist.m3u8
+#DESCRIPTION Sassari Badesi cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/isola-rossa.stream/chunklist_w1450929325.m3u8
+#DESCRIPTION Sassari Isola Rossa La Marinedda cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/la-ciaccia.stream/chunklist_w149263505.m3u8
+#DESCRIPTION Sassari La Ciaccia cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-002.whatsupcams.com/hls/it_stintino03.m3u8
+#DESCRIPTION Sassari La Pelosa wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_palau09.m3u8
+#DESCRIPTION Sassari Palau Porto Pollo 1 wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_palau04.m3u8
+#DESCRIPTION Sassari Palau Porto Pollo 3 wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_palau11.m3u8
+#DESCRIPTION Sassari Palau Porto Pollo 4 wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_palau02.m3u8
+#DESCRIPTION Sassari Palau Porto Pollo beach wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_palau13.m3u8
+#DESCRIPTION Sassari Palau Porto di Palau wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_sassari01.m3u8
+#DESCRIPTION Sassari Porto Ferro wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta2/roccaruja-stintino.stream/playlist.m3u8
+#DESCRIPTION Sassari Roccaruja Stintino cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_stintino02.m3u8
+#DESCRIPTION Sassari Stintino Beach Le Saline wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/albissola-marina.stream/chunklist_w1513566126.m3u8
+#DESCRIPTION Savona Albissola Marina cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/andora.stream/chunklist_w1426044967.m3u8
+#DESCRIPTION Savona Andora cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/lido-di-varazze.stream/chunklist_w556119849.m3u8
+#DESCRIPTION Savona Lido di Varezze cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marina-di-varazze.stream/chunklist_w325660699.m3u8
+#DESCRIPTION Savona Marina di Varezze cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/vado-ligure.stream/chunklist_w750270811.m3u8
+#DESCRIPTION Savona Vado Ligure cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/2649/videos/2649_fullHD.m3u8
 #DESCRIPTION Schnals Grawand cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/10250/videos/10250_fullHD.m3u8
@@ -2507,14 +2839,42 @@
 #DESCRIPTION Seiseralm Puflatsch cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/7293/videos/7293_fullHD.m3u8
 #DESCRIPTION Seiseralm Punta d’oro 2.150m cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.earthcam.com/world/italy/syracuse/?cam=lemon_grove
+#DESCRIPTION Siracusa Lemon Grove @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/q=worst/www.earthcam.com/world/italy/syracuse/?cam=lemon_grove
 #DESCRIPTION Siracusa Lemon Grove cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/5339/videos/5339_fullHD.m3u8
 #DESCRIPTION Stilfser Joch Tibet Hütte cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_pula01.m3u8
+#DESCRIPTION Sud Sardegna Marina di Gonnesa Porto Paglia wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_buggerru03.m3u8
+#DESCRIPTION Sud Sardegna Buggerru San Nicolò 1 wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_buggerru02.m3u8
+#DESCRIPTION Sud Sardegna Buggerru San Nicolò wx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//http%3a//127.0.0.1%3a8088/https%3a//kadath.ivotv.it/reteivo/costarei-nord/playlist.m3u8
+#DESCRIPTION Sud Sardegna Costa Rei Nord cx \c00ffff00 ## 22.12.26 OFF
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/kadath.ivotv.it/reteivo/costarei-sud/playlist.m3u8
+#DESCRIPTION Sud Sardegna Costa Rei Sud cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/marina-di-carloforte.stream/chunklist_w47719688.m3u8
+#DESCRIPTION Sud Sardegna Marina di Carloforte cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_giba01.m3u8
+#DESCRIPTION Sud Sardegna Porto Botte wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-006.whatsupcams.com/hls/it_santantioco01.m3u8
+#DESCRIPTION Sud Sardegna S Antioco 1 wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta2/sant-antioco.stream/chunklist_w504803495.m3u8
+#DESCRIPTION Sud Sardegna S Antioco cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-007.whatsupcams.com/hls/it_castidias01.m3u8
+#DESCRIPTION Sud Sardegna castidias Cala Sinzias wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/campomarino.stream/chunklist_w1525997271.m3u8
+#DESCRIPTION Taranto Campomarino cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/san-vito.stream/chunklist_w1628137139.m3u8
+#DESCRIPTION Taranto San Vito cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/torretta-mare.stream/chunklist_w1948045072.m3u8
+#DESCRIPTION Taranto Torretta Mare cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/it_pietracamela01.m3u8
 #DESCRIPTION Teramo Pietracamela Panorama 501 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/it_pratiditivo02.m3u8
-#DESCRIPTION Teramo Pietracamela Prati di Tivo Gran Sasso 202 wx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Teramo Pietracamela Prati di Tivo Gran Sasso 202 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=cocivferri1
 #DESCRIPTION Terzo Valico dei Giovi Genoa Junction Project 1 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=cocivlinea108
@@ -2527,10 +2887,16 @@
 #DESCRIPTION Terzo Valico dei Giovi Genoa Junction Project 6 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=cocivferri
 #DESCRIPTION Terzo Valico dei Giovi Genoa Junction Project 7 cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/torino-regio-parco.stream/chunklist_w1538914537.m3u8
+#DESCRIPTION Torino Regio Parco cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=63ff68a35780d
-#DESCRIPTION Torriglia Square cx
+#DESCRIPTION Torriglia Square @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/6522/videos/6522_fullHD.m3u8
 #DESCRIPTION Trafoi Furkelhütte cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/selinunte.stream/chunklist_w832745672.m3u8
+#DESCRIPTION Trapani Selinunte cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/stagnone-marsala.stream/chunklist_w2041202007.m3u8
+#DESCRIPTION Trapani Stagnone-Marsala cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-001.whatsupcams.com/hls/it_tsborsa.m3u8
 #DESCRIPTION Trieste Borsa wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/video1.earthcam.com/myearthcam/4eee115c783cef7f4b734ecfa7493104.flv/playlist.m3u8
@@ -2538,9 +2904,13 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-005.whatsupcams.com/hls/it_trieste02.m3u8
 #DESCRIPTION Trieste view of Miramare Castle 502 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=collebercia
-#DESCRIPTION Turin Cesana Torinese Colle Bercia cx
+#DESCRIPTION Turin Cesana Torinese Colle Bercia @ cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5dea09b77bc9e:
+#DESCRIPTION Turin Cesana Torinese Sportinia @ cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5dea09b77bc9e
 #DESCRIPTION Turin Cesana Torinese Sportinia cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/8920/videos/8920_fullHD.m3u8
+#DESCRIPTION Val Casies Tesido cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1219/videos/1219_fullHD.m3u8
 #DESCRIPTION Val Gardena Ciampinoi 2.254m cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1382/videos/1382_fullHD.m3u8
@@ -2549,16 +2919,16 @@
 #DESCRIPTION Val Gardena Col Raiser 2.106m cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1186/videos/1186_fullHD.m3u8
 #DESCRIPTION Val Gardena Dantercepie 2.305m cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream1.panomax.com/camera-12030/live.m3u8
+#DESCRIPTION Val Gardena Piz Sella 4K cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/4495/videos/4495_fullHD.m3u8
 #DESCRIPTION Val Gardena Sasso Levante 2.240m cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/1044/videos/1044_fullHD.m3u8
 #DESCRIPTION Val Gardena Seceda 2.518m cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/8920/videos/8920_fullHD.m3u8
-#DESCRIPTION Val Casies Tesido cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream1.panomax.com/camera-12030/live.m3u8
-#DESCRIPTION Val Gardena Piz Sella 4K cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/8731/videos/8731_fullHD.m3u8
 #DESCRIPTION ValCasies Monguelfo cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/bedero.stream/chunklist_w906178286.m3u8
+#DESCRIPTION Varese Bedero cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-002.whatsupcams.com/hls/it_caorle04.m3u8
 #DESCRIPTION Venezia Caorle 204 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn-007.whatsupcams.com/hls/it_caorle08.m3u8
@@ -2569,6 +2939,12 @@
 #DESCRIPTION Venezia Rosolina Mare III wx \c00ffff00 ## 08.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cdn-005.whatsupcams.com/hls/it_rosolinamare04.m3u8
 #DESCRIPTION Venezia Rosolina Mare IV wx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/via-della-scala.stream/chunklist_w221411157.m3u8
+#DESCRIPTION Venezia Via della Scala cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/capodimonte.stream/chunklist_w2090531429.m3u8
+#DESCRIPTION Viterbo Capodimonte cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/5e0add8153fcd.streamlock.net%3a1936/vedetta/civita-bagnoregio.stream/chunklist_w548388316.m3u8
+#DESCRIPTION Viterbo Civita Bagnoregio cx
 #SERVICE 1:64:29:0:0:0:0:0:0:0::=== Jamaica ===
 #DESCRIPTION === Jamaica ===
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.earthcam.com/world/jamaica/negril/?cam=rickscafe
@@ -2604,7 +2980,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.kt.kg%3a5443/live/camera15.m3u8
 #DESCRIPTION Kyrgyzstan 15 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.kt.kg%3a5443/live/camera16.m3u8
-#DESCRIPTION Kyrgyzstan 16 cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Kyrgyzstan 16 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.kt.kg%3a5443/live/camera18.m3u8
 #DESCRIPTION Kyrgyzstan 18 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.kt.kg%3a5443/live/camera19.m3u8
@@ -2835,20 +3211,12 @@
 #DESCRIPTION Scheveningen Pier noord cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5b8d2cbe62ad6.streamlock.net/live/schier.stream/playlist.m3u8
 #DESCRIPTION Schiermonnikoog Haven cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/tvschijndel
-#DESCRIPTION Schijndel cx \c00ffff00 ## 11.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5f9796575af00.streamlock.net/live/terherne.stream/playlist.m3u8
-#DESCRIPTION Terherne Haven cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5b8d2cbe62ad6.streamlock.net/live2/tschor.stream/playlist.m3u8
 #DESCRIPTION Terneuzen Haven van Paal cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//6162417352ffd.streamlock.net/live/koog.stream/playlist.m3u8
 #DESCRIPTION Texel De Koog cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5f9796575af00.streamlock.net/live/teso.stream/playlist.m3u8
-#DESCRIPTION Texel Veerboot cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=webcambijland&amp;autoplay=1
 #DESCRIPTION Tolkamer Jachthaven De Bijland cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//camstreamer.com/embed/a2934d8c100ebad/S-28625
-#DESCRIPTION Urk Staversekade cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5b8d2cbe62ad6.streamlock.net/live/vlissingen4.stream/playlist.m3u8
 #DESCRIPTION Vlissingen Ferry cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//565c3c746b763.streamlock.net/live/vlissingen5.stream/playlist.m3u8
@@ -2865,10 +3233,6 @@
 #DESCRIPTION Zeilklipper Bontekoe cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/ipcamlive.com/player/player.php?alias=debrandingzoutelande
 #DESCRIPTION Zoutelande De Branding cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//live.netcamviewer.nl/Webcam-Zoutelande/461
-#DESCRIPTION Zoutelande Langstraat cx \c00ffff00 ## 11.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//5b8d2cbe62ad6.streamlock.net/live/zwartsluis.stream/playlist.m3u8
-#DESCRIPTION Zwartsluis Zwarte water cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 1:64:33:0:0:0:0:0:0:0::=== New Zealand ===
 #DESCRIPTION === New Zealand ===
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.edenpark.co.nz/hls/turfcam.m3u8
@@ -2881,8 +3245,6 @@
 #DESCRIPTION Dunedin cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.earthcam.com/world/newzealand/queenstown/?cam=queenstown
 #DESCRIPTION Queenstown cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/spencerparkslsc
-#DESCRIPTION Spencerville Spencer Park Beach cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//api.corolive.nz/memfs/283795aa-816e-4d95-8ac0-05cabb67c05e.m3u8
 #DESCRIPTION Whitianga cx
 #SERVICE 1:64:34:0:0:0:0:0:0:0::=== Norway ===
@@ -2933,8 +3295,6 @@
 #DESCRIPTION Loen Skylift Hoven cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.panomax.com/cams/5067/videos/5067_fullHD.m3u8
 #DESCRIPTION Nordkapp cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.twitch.tv/oppdal_skisenter
-#DESCRIPTION Oppdal Skisenter cx \c00ffff00 ## 12.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kamera.vegvesen.no/public/1229001_1/hls_1_stream_1_orig.m3u8
 #DESCRIPTION Riksvei 7 Dyranut cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kamera.vegvesen.no/public/1229038_2/manifest.m3u8
@@ -3004,27 +3364,19 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//videocdn.km-net.pl/Iwkowa/tracks-v1/mono.m3u8
 #DESCRIPTION Brzesko Iwkowa Centrum cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/brzyno_przystan_j_zarnowieckie_static.stream/playlist.m3u8
-#DESCRIPTION Brzyno Przystań cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Brzyno Przystań cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/bukovina_cam_7aa04f/bukovina_cam_7aa04f.stream/chunks.m3u8
 #DESCRIPTION Bukowina Tatrzańska Hotel BUKOVINA lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/olczan_cam_65ae74/olczan_cam_65ae74.stream/chunks.m3u8
 #DESCRIPTION Bukowina Tatrzańska UFO Ski Stok narciarskiy lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/bukovina_cam_c632c4/bukovina_cam_c632c4.stream/chunks.m3u8
-#DESCRIPTION Bukowina Tatrzańska termy Bukovina Hotel cx \c00ffff00 ## 23.11.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/bukovina_cam_c632c4/bukovina_cam_c632c4.stream/playlist.m3u8
-#DESCRIPTION Bukowina Tatrzańska Hotel Bukovina cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/airnet_cam_d60f3c/airnet_cam_d60f3c.stream/playlist.m3u8
 #DESCRIPTION Bukowina Tatrzańska Rzepiska Tatry lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hls7.webcamera.pl/skywind_cam_1f9295/skywind_cam_1f9295.stream/playlist.m3u8
 #DESCRIPTION Bukowina Tatrzańska lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/skywind_cam_3c5be6/skywind_cam_3c5be6.stream/playlist.m3u8
 #DESCRIPTION Bukowina TatrzańskaKurucowy Wierch lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//vm2.umig.busko.pl/webcam/cam13.m3u8
-#DESCRIPTION BuskoZdrój Fontanna przy tężni cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//vm2.umig.busko.pl/webcam/cam1.m3u8
 #DESCRIPTION BuskoZdrój Plac Zwycięstwa wx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//vm2.umig.busko.pl/webcam/cam11.m3u8
-#DESCRIPTION BuskoZdrój Tężnia cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//vm2.umig.busko.pl/webcam/cam4.m3u8
 #DESCRIPTION BuskoZdrój Wejście do parku zdrojowego cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//vm2.umig.busko.pl/webcam/cam2.m3u8
@@ -3147,8 +3499,6 @@
 #DESCRIPTION Grudziądz Ogród Botaniczny lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/grudziadz_wisla_static.stream/playlist.m3u8
 #DESCRIPTION Grudziądz Widok na Wisłęcx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//cam.tvsm.pl/live/Klimek.stream/chunklist_w1661296438.m3u8
-#DESCRIPTION Grudziądz Widok z wieży Klimek cx \c00ffff00 ## 12.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/grzybowo_cam_31ad63/grzybowo_cam_31ad63.stream/playlist.m3u8
 #DESCRIPTION Grzybowo @ lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn.stream360.pl/ipcamstream360/AlarmService1/chunklist_w375149771.m3u8
@@ -3199,8 +3549,6 @@
 #DESCRIPTION Jastarnia Molo cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/jastarnia_rondo_static.stream/chunklist_w1472961177.m3u8
 #DESCRIPTION Jastarnia Rondo cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream2.webcamera.pl/jastarnia_cam_a14385/jastarnia_cam_a14385.stream/playlist.m3u8
-#DESCRIPTION Jastarnia Zatoka Pucka cx \c00ffff00 ## 08.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/jastrzebiagora_plaza_static.stream/chunklist_w1641669345.m3u8
 #DESCRIPTION Jastrzębia Góra Plaża cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/03jawor/tracks-v1/mono.m3u8
@@ -3315,8 +3663,6 @@
 #DESCRIPTION Kraków Rynek Główny Sukiennice lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/krakow_cam_9a3b91/krakow_cam_9a3b91.stream/playlist.m3u8
 #DESCRIPTION Kraków Rynek Główny lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/krasocin_cam_42cdc1/krasocin_cam_42cdc1.stream/chunks.m3u8
-#DESCRIPTION Krasocin Widok z holenderskiego Wiatraka cx \c00ffff00 ## 08.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/krokowa_rondo_obrotowa.stream/playlist.m3u8
 #DESCRIPTION Krokowa Rondo cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//91.230.221.43%3a8092/hls/live.stream.m3u8
@@ -3379,8 +3725,6 @@
 #DESCRIPTION Malbork Al Rodła Mickiewicza cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Mainsoft_Plac_Slowianski/tracks-v1/mono.m3u8
 #DESCRIPTION Malbork Al Rodła Plac Słowiański cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Krakus_Rodla_17_Marca/tracks-v1/mono.m3u8
-#DESCRIPTION Malbork Aleja Rodła / Marca cx \c00ffff00 ## 19.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Wojska_Polskiego_1/tracks-v1/mono.m3u8
 #DESCRIPTION Malbork Aleja Wojska Polskiego DK kierunek Elbląg cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/MAT-POZ/tracks-v1/mono.m3u8
@@ -3393,8 +3737,6 @@
 #DESCRIPTION Malbork Państwowa Straż Pożarna cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Starostwo_urzad/tracks-v1/mono.m3u8
 #DESCRIPTION Malbork Plac K Jagiellończyka cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/przytans_malbork/tracks-v1/mono.m3u8
-#DESCRIPTION Malbork Przystań żeglarska Park Północny wx \c00ffff00 ## 04.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Rondo_Sienkiewicza_Wiezowiec/tracks-v1/mono.m3u8
 #DESCRIPTION Malbork Rondo Jasna Henryka Sienkiewicza cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Lotnikow/tracks-v1/mono.m3u8
@@ -3413,26 +3755,18 @@
 #DESCRIPTION Malbork Wieża Ciśnień cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.malborskieswiatlowody.pl%3a18850/Rydwan/tracks-v1/mono.m3u8
 #DESCRIPTION Malbork ul WałowaBoczna cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_szymonka/tracks-v1/mono.m3u8
-#DESCRIPTION Marina Akademia Żeglarska Klub Mila cx \c00ffff00 ## 19.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_lester2/tracks-v1/mono.m3u8
 #DESCRIPTION Marina Lester Club cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/mielno_cam_0e2e7c/mielno_cam_0e2e7c.stream/playlist.m3u8
 #DESCRIPTION Mielno lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_mikolajki2/tracks-v1/mono.m3u8
-#DESCRIPTION Mikołajki Jezioro Mikołajskie Statek Chopin lx \c00ffff00 ## 19.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/skywind_cam_267ae1/skywind_cam_267ae1.stream/playlist.m3u8
 #DESCRIPTION Mikołajki Panorama Jeziora Mikołajskiego lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_talty2/tracks-v1/mono.m3u8
-#DESCRIPTION Mikołajki Tałty Jezioro Tałty cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_mikolajki4/tracks-v1/mono.m3u8
 #DESCRIPTION Mikołajki Wioska Żeglarska cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.arkomnet.eu/mrondo/tracks-v1/mono.m3u8
 #DESCRIPTION Milówka Rondo w centrum cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/mirsk_6103/tracks-v1/mono.m3u8
 #DESCRIPTION Mirsk Panorama cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hls1.webcamera.pl/miedzyzdroje_cam_52898b/miedzyzdroje_cam_52898b.stream/playlist.m3u8
-#DESCRIPTION Miädzyzdroje plaza cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/gorazar_cam_3353f6/gorazar_cam_3353f6.stream/playlist.m3u8
 #DESCRIPTION Międzybrodzie Żywieckie Góra Żar lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/gorazar_cam_2f2889/gorazar_cam_2f2889.stream/playlist.m3u8
@@ -3444,13 +3778,11 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/apiconnect2_alejagwiazd/index.m3u8
 #DESCRIPTION Międzyzdroje Aleja Gwiazd cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream5.lantech.com.pl/hls/miedzyzdroje_aquamarina/index.m3u8
-#DESCRIPTION Międzyzdroje Aquamarina cx \c00ffff00 ## 23.11.26 OFF
+#DESCRIPTION Międzyzdroje Aquamarina cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/apiconnect4_molo1/tracks-v1/mono.m3u8
 #DESCRIPTION Międzyzdroje Molo plaża cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream5.lantech.com.pl/hls/miedzyzdroje_panorama/index.m3u8
-#DESCRIPTION Międzyzdroje Panorama cx \c00ffff00 ## 23.11.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/miedzyzdroje_cam_52898b/miedzyzdroje_cam_52898b.stream/playlist.m3u8
-#DESCRIPTION Międzyzdroje Plaża cx \c00ffff00 ## 23.11.26 OFF
+#DESCRIPTION Międzyzdroje Panorama cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/apiconnect2_alejagwiazd/tracks-v1/mono.m3u8
 #DESCRIPTION Międzyzdroje Promenada Gwiazd cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/miedzyzdroje_cam_613997/miedzyzdroje_cam_613997.stream/playlist.m3u8
@@ -3463,14 +3795,8 @@
 #DESCRIPTION Myślenice Harbutowice Szklana Góra lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/tv_cam_781381/tv_cam_781381.stream/playlist.m3u8
 #DESCRIPTION Najpiękniejsze Polskie Plaże lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_niegocin/tracks-v1/mono.m3u8
-#DESCRIPTION Nautica Marina cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/niechorzeplaza_cam_956637/niechorzeplaza_cam_956637.stream/playlist.m3u8
 #DESCRIPTION Niechorze Plaża lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hstream1.webcamera.pl/niedzica_cam_a6aff0/niedzica_cam_a6aff0.stream/playlist.m3u8
-#DESCRIPTION Niedzica Jezioro i zamek w Czorsztynie cx \c00ffff00 ## 11.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//stream.hlg.com.pl/planty.m3u8
-#DESCRIPTION Nowa Dęba Rynek cx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//91.238.55.4%3a5080/LiveApp/streams/357098515730062085695307.m3u8
 #DESCRIPTION Nowa Ruda Widok na Ratusz cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/kurzagora_cam_32863f/kurzagora_cam_32863f.stream/playlist.m3u8
@@ -3493,16 +3819,14 @@
 #DESCRIPTION Nowy Sącz Gródek nad Dunajcem Jezioro Rożnowskie II cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tvbrzesko.pl/CX5/tracks-v1/mono.m3u8
 #DESCRIPTION Okocim Kościół cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tvbrzesko.pl/CX1/tracks-v1/mono.m3u8
-#DESCRIPTION Okocim Panorama 2 lx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//tvbrzesko.pl/CX2/tracks-v1/mono.m3u8
 #DESCRIPTION Okocim Panorama cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.kamera24.pl/rynek/tracks-v1/mono.m3u8
 #DESCRIPTION Oleśnica Bazylika Mniejsza i Zamek Książąt Opolskich cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hls13.webcamera.pl/olsztyn_cam_43a997/olsztyn_cam_43a997.stream/playlist.m3u8
-#DESCRIPTION Olsztyn Panorama miasta lx \c00ffff00 ## 16.12.26 OFF
+#DESCRIPTION Olsztyn Panorama miasta lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/olsztyn_cam_43a997/olsztyn_cam_43a997.stream/playlist.m3u8
-#DESCRIPTION Olsztyn Panorama lx \c00ffff00 ## 16.12.26 OFF
+#DESCRIPTION Olsztyn Panorama lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream2.webcamera.pl/olsztyn_cam_b8151b/olsztyn_cam_b8151b.stream/playlist.m3u8
 #DESCRIPTION Olsztyn Słoneczna Polana lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/domecko2/tracks-v1/mono.m3u8
@@ -3516,7 +3840,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/otmuchow2/tracks-v1/mono.m3u8
 #DESCRIPTION Otmuchów Rynek zamek cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.kamera24.pl/umolawa/tracks-v1/mono.m3u8
-#DESCRIPTION Oława Rynek cx
+#DESCRIPTION Oława Rynek cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/molo_cam_b12e5a/molo_cam_b12e5a.stream/playlist.m3u8
 #DESCRIPTION Oświęcim Osiek Molo Resort lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/oswiecim_cam_f19b05/oswiecim_cam_f19b05.stream/playlist.m3u8
@@ -3526,27 +3850,19 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//online2.kamery24.org/cam/pilzno.m3u8
 #DESCRIPTION Pilzno Rynek wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_pieknagora2/tracks-v1/mono.m3u8
-#DESCRIPTION Piękna Góra Port Sailor lx \c00ffff00 ## 19.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_pieknybrzeg2/tracks-v1/mono.m3u8
-#DESCRIPTION Piękny Brzeg cx \c00ffff00 ## 17.12.26 OFF
+#DESCRIPTION Piękna Góra Port Sailor lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//live.kamera24.pl/umolawa/index.m3u8
-#DESCRIPTION Poland 8a cx
+#DESCRIPTION Poland 8a cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.arkomnet.eu/ciecina/index.m3u8
 #DESCRIPTION Poland 9 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//91.238.55.4%3a5080/LiveApp/streams/316365458321580771001773.m3u8
 #DESCRIPTION Polanica Zdrój Kościół cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/polanczyk_cam_aa8511/polanczyk_cam_aa8511.stream/playlist.m3u8
 #DESCRIPTION Polańczyk Jezioro Solińskie II lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_ros1/tracks-v1/mono.m3u8
-#DESCRIPTION Port Euforia cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_wilkasy1/tracks-v1/mono.m3u8
 #DESCRIPTION Port PTTK cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_pieknagora1/tracks-v1/mono.m3u8
-#DESCRIPTION Port Sailor lx \c00ffff00 ## 19.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_kal1/tracks-v1/mono.m3u8
-#DESCRIPTION Port Unia Niebieska Tawerna cx \c00ffff00 ## 17.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_staresady/tracks-v1/mono.m3u8
-#DESCRIPTION Port Chillout Stare Sady cx \c00ffff00 ## 23.11.26 OFF
+#DESCRIPTION Port Sailor lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/poznan_cam_a2ec1b/poznan_cam_a2ec1b.stream/chunks.m3u8
 #DESCRIPTION Poznań Stary Rynek lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.prudnik.eu/kopabiskupia.m3u8
@@ -3562,7 +3878,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.kamera24.pl/posir2/tracks-v1/mono.m3u8
 #DESCRIPTION Przemyśl Stok narciarski Stacja górna wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/brzyno_przystan_j_zarnowieckie_static.stream/chunklist_w62193867.m3u8
-#DESCRIPTION Puck Brzyno Jezioro Żarnowieckie cx \c00ffff00 ## 19.12.26 OFF
+#DESCRIPTION Puck Brzyno Jezioro Żarnowieckie cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/gniezdzewo_rondo_obrotowa.stream/chunklist_w760292843.m3u8
 #DESCRIPTION Puck Gnieżdżewo Rondo cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/krokowa_rondo_obrotowa.stream/chunklist_w1283907358.m3u8
@@ -3583,8 +3899,6 @@
 #DESCRIPTION PuckBiałogóra Plaża cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/gminarewal_cam_95ef9b/gminarewal_cam_95ef9b.stream/playlist.m3u8
 #DESCRIPTION Pustkowo Krzyż Nadziei lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cdn.stream360.pl/vigorcam/PyrzyceLive_aac/chunklist_w1719203165.m3u8
-#DESCRIPTION Pyrzyce Panorama miasta wx \c00ffff00 ## 04.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hls1.webcamera.pl/pszow2_cam_4b93fa/pszow2_cam_4b93fa.stream/playlist.m3u8
 #DESCRIPTION Pyszów Lodowisko wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//video.raciborz24.pl/hls/straz_high/index.m3u8
@@ -3611,18 +3925,12 @@
 #DESCRIPTION Reda Skrzyżowanie cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hls.r-ce.pl/rynekk.m3u8
 #DESCRIPTION Robczyce Rynekcx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_guziankaw1/tracks-v1/mono.m3u8
-#DESCRIPTION Ruciane Nida Guzianka Wielka cx \c00ffff00 ## 17.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_guziankaw2/tracks-v1/mono.m3u8
-#DESCRIPTION RucianeNida Skarpa Guzianka Wielka cx \c00ffff00 ## 17.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/atvjet/tracks-v1/mono.m3u8
 #DESCRIPTION Rybnik Jezioro Rybnickie cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/kiczeraski_cam_82a692/kiczeraski_cam_82a692.stream/playlist.m3u8
 #DESCRIPTION Rymanów Kiczera Stok narciarski 2 wx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/kiczeraski_cam_73be2c/kiczeraski_cam_73be2c.stream/playlist.m3u8
 #DESCRIPTION Rymanów Kiczera Stok narciarski II wx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_ryn3/tracks-v1/mono.m3u8
-#DESCRIPTION Ryn Ekomarina Jezioro Ryńskie cx \c00ffff00 ## 01.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/ryn_cam_540c92/ryn_cam_540c92.stream/playlist.m3u8
 #DESCRIPTION Ryn Jezioro Ryńskie Przystań żeglarska lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.profnet.com.pl%3a1936/liverec/rondo.stream/chunklist_w815911512.m3u8
@@ -3691,8 +3999,6 @@
 #DESCRIPTION Szczyrk Beskid Sport Arena lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/cos_cam_877af9/cos_cam_877af9.stream/playlist.m3u8
 #DESCRIPTION Szczyrk FIS obrotowa.m3u8
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/tmr_cam_c488d9/tmr_cam_c488d9.stream/playlist.m3u8
-#DESCRIPTION Szczyrk Hala Skrzyczeńska cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/tmr_cam_bbce85/tmr_cam_bbce85.stream/playlist.m3u8
 #DESCRIPTION Szczyrk Zbójnicka Kopa lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streaming.airmax.pl/szprotawa2/tracks-v1/mono.m3u8
@@ -3717,26 +4023,14 @@
 #DESCRIPTION Ustronie Morskie Plaża (gawex) cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hls1.webcamera.pl/umustronie_cam_8305a4/umustronie_cam_8305a4.stream/playlist.m3u8
 #DESCRIPTION Ustronie Morskie plaża lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//194.177.28.70%3a1935/live/stream/czantoria001.stream/chunklist_w279970943.m3u8
-#DESCRIPTION Ustroń Czantoria wyciąg orczykowy „Faturka cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//194.177.28.70%3a1935/live/stream/czantoria002.stream/chunklist_w1912781520.m3u8
 #DESCRIPTION Ustroń Czantoria wyciąg talerzykowy Stokłosica cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/nocowanie_cam_a470d8/nocowanie_cam_a470d8.stream/chunks.m3u8
 #DESCRIPTION Ustroń Rynek lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//streaming.ustrzyki-dolne.pl%3a60554/live/mp4%3aKamera_Deby.stream/chunklist_w1586820552.m3u8
-#DESCRIPTION Ustrzyki Dolne Park pod Dębami cx \c00ffff00 ## 04.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//streaming.ustrzyki-dolne.pl%3a60554/live/mp4%3aKamera_Rynek2.stream/chunklist_w574170832.m3u8
-#DESCRIPTION Ustrzyki Dolne Rynek II wx \c00ffff00 ## 04.11.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//streaming.ustrzyki-dolne.pl%3a60554/live/mp4%3aKamera_Rynek.stream/chunklist_w2040157373.m3u8
-#DESCRIPTION Ustrzyki Dolne Rynek wx \c00ffff00 ## 04.11.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//s1.transmi.to/rtplive/carynust.stream/chunklist_w1762096024.m3u8
-#DESCRIPTION Ustrzyki Górne Terebowiec cx \c00ffff00 ## 19.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream2.webcamera.pl/witanowice_cam_09d640/witanowice_cam_09d640.stream/playlist.m3u8
 #DESCRIPTION Wadowice Kościół pw. św. Mikołaja lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream2.webcamera.pl/warszawa_cam_d0fc4d/warszawa_cam_d0fc4d.stream/playlist.m3u8
 #DESCRIPTION Warszawa Pałac Kultury i Nauki lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/warszawa_cam_5f3b1a/warszawa_cam_5f3b1a.stream/chunks.m3u8
-#DESCRIPTION Warszawa Plac Zamkowy cx \c00ffff00 ## 04.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/warszawa_cam_f2b95c/warszawa_cam_f2b95c.stream/playlist.m3u8
 #DESCRIPTION Warszawa Stadion Narodowy lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/krakow_cam_4c3e37/krakow_cam_4c3e37.stream/chunks.m3u8
@@ -3760,9 +4054,9 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/wejherowo_wzgorze_wolnosci_obrotowa.stream/playlist.m3u8
 #DESCRIPTION Wejherowo Panorama 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/wejherowo_cam_e071d5/wejherowo_cam_e071d5.stream/chunks.m3u8
-#DESCRIPTION Wejherowo Panorama 3 lx
+#DESCRIPTION Wejherowo Panorama 3 lx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/wejherowo_cam_e071d5/wejherowo_cam_e071d5.stream/playlist.m3u8
-#DESCRIPTION Wejherowo Panorama lx
+#DESCRIPTION Wejherowo Panorama lx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/wejherowo_plac_jakuba_obrotowa.stream/playlist.m3u8
 #DESCRIPTION Wejherowo Plac Jakuba Wejhera cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/wejherowo_skrzyzowanie_rybacka_k6_static.stream/playlist.m3u8
@@ -3777,8 +4071,6 @@
 #DESCRIPTION Wieżyca lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/cienkow_cam_aaa4dd/cienkow_cam_aaa4dd.stream/chunks.m3u8
 #DESCRIPTION Wisła Cieńków Stok narciarski cx \c00ffff00 ## 11.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//hoktastream1.webcamera.pl/wisla_cam_e154be/wisla_cam_e154be.stream/playlist.m3u8
-#DESCRIPTION Wisła Deptak cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/wisla_cam_3d639c/wisla_cam_3d639c.stream/chunks.m3u8
 #DESCRIPTION Wisła Malinka Skocznia lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/nowaosada_cam_92b220/nowaosada_cam_92b220.stream/chunks.m3u8
@@ -3809,38 +4101,30 @@
 #DESCRIPTION Węgierska Górka Pumptrack cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.arkomnet.eu/wgrondo/tracks-v1/mono.m3u8
 #DESCRIPTION Węgierska Górka Rondo cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.arkomnet.eu/TSMetalWG/tracks-v1/mono.m3u8
-#DESCRIPTION Węgierska Górka Stadion TS METAL cx \c00ffff00 ## 11.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//91.224.104.112/zielona_kosciuszki/tracks-v1/mono.m3u8
 #DESCRIPTION Węgierska Górka ul.Zielona cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_pieknagora3/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Basen portowy Sailor jezioro Kisajno cx \c00ffff00 ## 19.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_sonata/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Harsz Kemping Sonata cx \c00ffff00 ## 17.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_mila1/tracks-v1/mono.m3u8
-#DESCRIPTION Węgorzewo Jezioro Bełdany cx \c00ffff00 ## 27.10.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_bogaczewo/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Jezioro Boczne II cx \c00ffff00 ## 11.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_mamrymix2/tracks-v1/mono.m3u8
-#DESCRIPTION Węgorzewo Jezioro Mamry cx \c00ffff00 ## 01.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_rydzewo1/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Jezioro Niegocin marina Lester Club cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_ryn2/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Jezioro Ryńskie port Bocianie Gniazdo cx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_mila2/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Jezioro Szymoneckie przystań Szymonka cx \c00ffff00 ## 11.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_pieknybrzeg1/tracks-v1/mono.m3u8
-#DESCRIPTION Węgorzewo Jezioro Święcajty Piękny Brzeg cx \c00ffff00 ## 01.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_nowyharsz1/tracks-v1/mono.m3u8
-#DESCRIPTION Węgorzewo Nowy Harsz Jezioro Dargin 2 lx \c00ffff00 ## 11.12.26 OFF
+#DESCRIPTION Węgorzewo Nowy Harsz Jezioro Dargin 2 lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_nowyharsz/tracks-v1/mono.m3u8
-#DESCRIPTION Węgorzewo Nowy Harsz Jezioro Dargin lx \c00ffff00 ## 11.12.26 OFF
+#DESCRIPTION Węgorzewo Nowy Harsz Jezioro Dargin lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_ogonki/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Ogonki Jezioro Święcajty cx \c00ffff00 ## 17.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_keja/tracks-v1/mono.m3u8
 #DESCRIPTION Węgorzewo Port Keja cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.mazury24.eu/m_sztynort/tracks-v1/mono.m3u8
-#DESCRIPTION Węgorzewo Sztynort Jezioro Sztynorckie cx \c00ffff00 ## 17.12.26 OFF
+#DESCRIPTION Węgorzewo Sztynort Jezioro Sztynorckie cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//ls.tkchopin.pl%3a9043/live/wladyslawowo_aleja_gwiazd.stream/playlist.m3u8
 #DESCRIPTION Władysławowo Aleja Gwiazd Sportu cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/wladyslawowo_cam_459a14/wladyslawowo_cam_459a14.stream/playlist.m3u8
@@ -3909,8 +4193,6 @@
 #DESCRIPTION Zakopane Kasprowy Wierch lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hstream2.webcamera.pl/poreba_cam_e71a81/poreba_cam_e71a81.stream/chunks.m3u8
 #DESCRIPTION Zalew Świnna Poręba lx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream4.webcamera.pl/zamosc_cam_7cc632/zamosc_cam_7cc632.stream/chunks.m3u8
-#DESCRIPTION Zamość Rynek cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/pkl_cam_24d5c8/pkl_cam_24d5c8.stream/chunks.m3u8
 #DESCRIPTION Zawoja Mosorny Groń lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream1.webcamera.pl/beskidzkiraj_cam_e512d7/beskidzkiraj_cam_e512d7.stream/chunks.m3u8
@@ -3978,7 +4260,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.arkomnet.eu/zielona_kosciuszki/tracks-v1/mono.m3u8
 #DESCRIPTION Żywiec Węgierska Górka ul.Zielona cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hoktastream2.webcamera.pl/zarzecze_cam_242439/zarzecze_cam_242439.stream/chunks.m3u8
-#DESCRIPTION Żywiec Zarzecze Jezioro Żywieckie lx
+#DESCRIPTION Żywiec Zarzecze Jezioro Żywieckie lx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.arkomnet.eu/swinna/tracks-v1/mono.m3u8
 #DESCRIPTION Żywiec Świnna ul.Żywiecka cx
 #SERVICE 1:64:38:0:0:0:0:0:0:0::=== Portugal ===
@@ -4028,7 +4310,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//webcam.primariaclujnapoca.ro/pmv2/stream.m3u8
 #DESCRIPTION Cluj Napoca Piata Unirii 2 lx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//https%3a//youtu.be/f43H3pS3l50
-#DESCRIPTION Cluj-Napoca Piata Unirii 3 lx
+#DESCRIPTION Cluj-Napoca Piata Unirii 3 lx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=5ebf89663f473&amp;autoplay=1
 #DESCRIPTION Constanța Mamaia Hotel Malibu cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/g0.ipcamlive.com/player/player.php?alias=savoy
@@ -4099,6 +4381,8 @@
 #DESCRIPTION Cherlak Irtysh river cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//prx.poster-abh.ru/WEB30-GudautaCentre/tracks-v1/index.m3u8
 #DESCRIPTION Guadauta cx
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3A//cctv1.weacom.ru/elka.skver.-9fd2b3ead0/tracks-v1/mono.ts.m3u8%3Ftoken%3D3.SjM7bVEfAAAAAAAAAPwABmJSaZ5N9Nn6u2UjhxyhwqXUksygvZqIhtUN%0A:Irkutsk Еlka skver cx
+#DESCRIPTION Irkutsk Еlka skver cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//krkvideo7.orionnet.online/cam524/index.m3u8
 #DESCRIPTION Krasnoyarsk 524 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//krkvideo7.orionnet.online/cam1478/index.m3u8
@@ -4126,7 +4410,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-19/tracks-v1/mono.m3u8
 #DESCRIPTION Krasnoyarsk flus 19 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-23/tracks-v1/mono.m3u8
-#DESCRIPTION Krasnoyarsk flus 23 cx
+#DESCRIPTION Krasnoyarsk flus 23 cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-26/tracks-v1/mono.m3u8
 #DESCRIPTION Krasnoyarsk flus 26 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-27/tracks-v1/mono.m3u8
@@ -4134,9 +4418,9 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-31/tracks-v1/mono.m3u8
 #DESCRIPTION Krasnoyarsk flus 31 lx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-35/tracks-v1/mono.m3u8
-#DESCRIPTION Krasnoyarsk flus 35 cx
+#DESCRIPTION Krasnoyarsk flus 35 cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-36/tracks-v1/mono.m3u8
-#DESCRIPTION Krasnoyarsk flus 36 cx
+#DESCRIPTION Krasnoyarsk flus 36 cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-37/tracks-v1/mono.m3u8
 #DESCRIPTION Krasnoyarsk flus 37 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//flussonic.multi-net.ru/dorogi-39/tracks-v1/mono.m3u8
@@ -4339,40 +4623,6 @@
 #DESCRIPTION Omsk Bulvar Kuzmina cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/vk.com/video-143491903_456239945
 #DESCRIPTION Omsk Multiple cams cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//central-park.camsh.orsk.ru/hls/central-park.m3u8
-#DESCRIPTION Orsk Central Park lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//ctc.camsh.orsk.ru/hls/ctc.m3u8
-#DESCRIPTION Orsk CTC lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//gagarina.camsh.orsk.ru/hls/gagarina.m3u8
-#DESCRIPTION Orsk Gagarina lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//kljuch.camsh.orsk.ru/hls/kljuch.m3u8
-#DESCRIPTION Orsk Kljuch lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//lenkom.camsh.orsk.ru/hls/lenkom.m3u8
-#DESCRIPTION Orsk Lenkom lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//mira-kramatorskaya.camsh.orsk.ru/hls/mira-kramatorskaya.m3u8
-#DESCRIPTION Orsk Mira Kramatorskaya lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//adm.camsh.ntsk.ru/hls/ntsk-adm.m3u8
-#DESCRIPTION Orsk Ntsk lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//alkomarket.camsh.ntsk.ru/hls/ntsk-alkomarket.m3u8
-#DESCRIPTION Orsk Ntsk Albomarket lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//uralskaya.camsh.ntsk.ru/hls/ntsk-uralskaya.m3u8
-#DESCRIPTION Orsk Ntsk Uralskaya lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//sberbank.camsh.ntsk.ru/hls/ntsk-sberbank.m3u8
-#DESCRIPTION Orsk Sberbank lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//shevchenko.camsh.orsk.ru/hls/shevchenko.m3u8
-#DESCRIPTION Orsk Shevchenko I lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//shevchenko2.camsh.orsk.ru/hls/shevchenko2.m3u8
-#DESCRIPTION Orsk Shevchenko II lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//tagilskaya.camsh.orsk.ru/hls/tagilskaya.m3u8
-#DESCRIPTION Orsk Tagilskaya lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//oztp-market.camsh.orsk.ru/hls/oztp-market.m3u8
-#DESCRIPTION Orsk Oztp Market lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//vasnetcova.camsh.orsk.ru/hls/vasnetcova.m3u8
-#DESCRIPTION Orsk Vasnetcova lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//vizazh.camsh.orsk.ru/hls/vizazh.m3u8
-#DESCRIPTION Orsk Vizazh I lx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//vokzal.camsh.orsk.ru/hls/vokzal.m3u8
-#DESCRIPTION Orsk Vokzal lx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/vk.com/video-40535376_456239699
 #DESCRIPTION Pavlovo Ul. Favorskovo cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/vk.com/video-106879986_456252666
@@ -4457,8 +4707,6 @@
 #DESCRIPTION Tulun Stop "Hotel Iya" cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//tv.t-tk.ru/1411/index.m3u8
 #DESCRIPTION Tulun Ugolshchikov microdistrict cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//ttv.t-tk.ru/1426/index.m3u8
-#DESCRIPTION Tulun Ugolshchikov microdistrict bus stop cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//dvr.usinsknet.ru%3a8081/hls/716/eb2c2d5b05e93ba125ef/playlist.m3u8
 #DESCRIPTION Usinsk Church of the Resurrection lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//cam.a-telecom.ru/Ust-Maya/tracks-v1/index.fmp4.m3u8
@@ -4490,7 +4738,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streamer.camera.rt.ru/public/variant.m3u8?sid=01ff488c-3cd3-46fa-90a5-a59f7da10b06
 #DESCRIPTION Yakutsk nr 2.....24/7 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streamer.camera.rt.ru/public/variant.m3u8?sid=3be6b20d-de8f-4cb2-898c-f4479e4141ae
-#DESCRIPTION Yakutsk nr 3.....20-8 cx
+#DESCRIPTION Yakutsk nr 3.....20-8 cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//streamer.camera.rt.ru/public/variant.m3u8?sid=aced4386-edb2-4fb7-b5af-62e1158e0aeb
 #DESCRIPTION Yakutsk nr 4.....8-20 lx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//31.131.80.2%3a8080/d16c8e89-0ca1-4c5c-ad84-f657f93fb5ef/mono.m3u8
@@ -4556,17 +4804,13 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_DOLNYSTAL.stream/playlist.m3u8
 #DESCRIPTION Bociany dolný štál cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_VAVRISOVO.stream/playlist.m3u8
-#DESCRIPTION Bociany vavrišovo cx
+#DESCRIPTION Bociany vavrišovo cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_VAVRISOVO2.stream/playlist.m3u8
 #DESCRIPTION Bociany vavrišovo 2 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_KLUKNAVA.stream/playlist.m3u8
 #DESCRIPTION Bociany kluknava cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_BRZOTIN.stream/playlist.m3u8
 #DESCRIPTION Bociany brzotín cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_LUPCA.stream/playlist.m3u8 
-#DESCRIPTION Bociany lupča Part. Ľupča cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_PRIBYLINA.stream/playlist.m3u8
-#DESCRIPTION Bociany Pribylina cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.twitch.tv/bratislavalive
 #DESCRIPTION Bratislava Live cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=PZMvWDB6O0o
@@ -4579,8 +4823,6 @@
 #DESCRIPTION Bratislava Vajnory Malé Karpaty cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_BREST.stream/playlist.m3u8
 #DESCRIPTION Břest cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//sstream.profi-net.sk/tmr//STREAM5.stream/playlist.m3u8
-#DESCRIPTION Brhliská Jasná cx \c00ffff00 ## 11.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=DgQm0yeoPOQ
 #DESCRIPTION Čadca výhľad z Hotela Husárik cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.profi-net.sk/tmr/STREAM40.stream/playlist.m3u8
@@ -4640,7 +4882,7 @@
 #SERVICE 5002:0:1:2:0:0:0:0:0:0:https%3a//dash.antik.sk/live/test_tahanovce/playlist.m3u8
 #DESCRIPTION Košice Ťahanovce cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//nstream.tssgroup.cloud/tss/fitechbb/video1.m3u8
-#DESCRIPTION Kováčová aquapark cx
+#DESCRIPTION Kováčová aquapark cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BUDKALIKAVKA.stream/playlist.m3u8
 #DESCRIPTION Kŕmidlo likavka cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/KROMERIZ.stream/playlist.m3u8
@@ -4724,7 +4966,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream2.profi-net.sk/donovaly/DONOVALY.stream/playlist.m3u8
 #DESCRIPTION Nízke Tatry Donovaly Záhradište cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/commercial/ROZHLADNA2.stream/playlist.m3u8
-#DESCRIPTION Nízke tatry panoráma II Jasná cx \c00ffff00 ## 01.12.26 OFF
+#DESCRIPTION Nízke tatry panoráma II Jasná cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.profi-net.sk/strba/OBEC_STRBA.stream/playlist.m3u8
 #DESCRIPTION Obec štrba cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=a2NzXPcX8hA
@@ -4772,7 +5014,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream2.profi-net.sk/commercial/RAJECKETEPLICE.stream/playlist.m3u8
 #DESCRIPTION Rajecké Teplice Spa Aphrodite cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/commercial/LADCEBUTKOV.stream/playlist.m3u8
-#DESCRIPTION Rajecká kotlina Ladce cx
+#DESCRIPTION Rajecká kotlina Ladce cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream2.profi-net.sk/tmr//STREAM56.stream/playlist.m3u8
 #DESCRIPTION Rovná hoľa Jasná cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/SCP.stream/playlist.m3u8
@@ -4819,8 +5061,6 @@
 #DESCRIPTION Ski lysa cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//nstream.tssgroup.cloud/tss/pcslovakia/video1.m3u8
 #DESCRIPTION SKI Nižná Ski centrum Uhliská cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/commercial/SKIPODBREZINY.stream/playlist.m3u8
-#DESCRIPTION Ski podbreziny cx \c00ffff00 ## 23.11.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=a22oNHbO140
 #DESCRIPTION SKI Považský Inovec Kálnica cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/https%3a//www.youtube.com/watch?v=bhR-dAIkEnk
@@ -4838,7 +5078,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.profi-net.sk/tmr//STREAM15.stream/playlist.m3u8
 #DESCRIPTION Starý smokovec Starý cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//hugh.cdn.rumble.cloud/live/3fms19g4/live-hls/xy2q-50q6/chunklist_i0_DVR.m3u8
-#DESCRIPTION Stropkov námestie cx
+#DESCRIPTION Stropkov námestie cx \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/DRAVCE_KRMIDLO.stream/playlist.m3u8
 #DESCRIPTION Sysľovské polia kŕmidlo cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//kukaj.profi-net.sk/live/BOCIANY_STRBA.stream/playlist.m3u8
@@ -5049,8 +5289,6 @@
 #DESCRIPTION South Korea 18 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//218.148.169.193%3a1935/live/20.stream/playlist.m3u8
 #DESCRIPTION South Korea 20 cx
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//218.148.169.193%3a1935/live/22.stream/playlist.m3u8
-#DESCRIPTION South Korea 22 cx \c00ffff00 ## 02.10.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//218.148.169.193%3a1935/live/23.stream/playlist.m3u8
 #DESCRIPTION South Korea 23 cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//218.148.169.193%3a1935/live/24.stream/playlist.m3u8
@@ -5509,7 +5747,7 @@
 #DESCRIPTION Georgia Atlanta Centennial Olympic Park cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//stream.resortcams.com/live/butternut.stream/playlist.m3u8
 #DESCRIPTION Georgia Blairsville Butternut Creek Golf Course @ cx
-#SERVICE 4097:0:0:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.earthcam.com/usa/georgia/brunswick/?cam=ccga_centerarts
+#SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//127.0.0.1%3a8088/www.earthcam.com/usa/georgia/brunswick/?cam=ccga_centerarts
 #DESCRIPTION Georgia Brunswick College of Coastal cx
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:http%3a//5c864aa99ee04.streamlock.net%3a1935/surfcam/live.stream/playlist.m3u8
 #DESCRIPTION Georgia Warm Winds cx
@@ -5823,10 +6061,6 @@
 #DESCRIPTION Vietnam 7 cx
 #SERVICE 1:64:49:0:0:0:0:0:0:0::=== TEST ===
 #DESCRIPTION === TEST ===
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.banja.top/fontana/fontana.m3u8?x=2026114231250
-#DESCRIPTION Vrnjačka Banja Fontana @ cx \c00ffff00 ## 16.12.26 OFF
-#SERVICE 5002:0:1:0:0:0:0:0:0:0:https%3a//live.banja.top/japan/japan.m3u8?x=2026114231331
-#DESCRIPTION Vrnjačka Banja Japanski vrt cx \c00ffff00 ## 16.12.26 OFF
 #SERVICE 1:64:4A:0:0:0:0:0:0:0::=== YOUTUBE ===
 #DESCRIPTION === YOUTUBE ===
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=NfQ0aDgnqIE
@@ -6080,7 +6314,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=cOmmvhDQ2HM
 #DESCRIPTION NASA 10 World Space Coast Live: 24/7 Views of NASA
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=6erj7ooA6CM
-#DESCRIPTION Nepal Annapurna Base Camp
+#DESCRIPTION Nepal Annapurna Base Camp \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=kaRVui_uXa8
 #DESCRIPTION Nepal Lukla
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=XNS6iXjQ4GM
@@ -6272,7 +6506,7 @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=K2gBg7jjhIc
 #DESCRIPTION United Kingdom @@
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=1E9GeddwfgY
-#DESCRIPTION United Kingdom Budle Bay Northumberland Meteor
+#DESCRIPTION United Kingdom Budle Bay Northumberland Meteor \c00ffff00 ## 22.12.26 OFF
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=MYeOK93smBw
 #DESCRIPTION United Kingdom Cresswell Northumberland Aurora
 #SERVICE 5002:0:1:0:0:0:0:0:0:0:streamlink%3a//www.youtube.com/watch?v=vK_d1lU0Up0
